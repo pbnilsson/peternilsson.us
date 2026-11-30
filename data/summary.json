@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T16:54:23.289Z",
+  "generated": "2026-11-30T01:54:39.628Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -17,68 +17,23 @@
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-11-28T16:54:23.289Z",
-      "to": "2026-11-29T16:54:23.289Z",
+      "from": "2026-11-29T01:54:39.628Z",
+      "to": "2026-11-30T01:54:39.628Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 3,
-        "clicks": 0,
-        "links": 0,
-        "visitors": 3,
+        "views": 4,
+        "clicks": 1,
+        "links": 1,
+        "visitors": 4,
         "contacts": 0,
         "contactVisitors": 0,
-        "days": 2,
+        "days": 1,
         "medianPagesPerVisit": 1,
-        "medianDepth": 44,
-        "medianSecs": 23
+        "medianDepth": 35,
+        "medianSecs": 8
       },
       "series": [
-        {
-          "t": "2026-11-28T17:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-28T18:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-28T19:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-28T20:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-28T21:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "t": "2026-11-28T22:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-28T23:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-29T00:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-11-29T01:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-11-29T02:00:00.000Z",
           "views": 0,
@@ -153,45 +108,74 @@
           "t": "2026-11-29T16:00:00.000Z",
           "views": 0,
           "visitors": 0
+        },
+        {
+          "t": "2026-11-29T17:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-29T18:00:00.000Z",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "t": "2026-11-29T19:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-29T20:00:00.000Z",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "t": "2026-11-29T21:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-29T22:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-29T23:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-30T00:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-11-30T01:00:00.000Z",
+          "views": 0,
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 2,
-          "visitors": 2,
-          "depth": null,
-          "secs": null,
-          "measured": 0
-        },
-        {
-          "key": "/consulting/about/",
-          "n": 1,
-          "visitors": 1,
-          "depth": 44,
-          "secs": 23,
-          "measured": 1
+          "n": 4,
+          "visitors": 4,
+          "depth": 35,
+          "secs": 8,
+          "measured": 2
         }
       ],
       "journeys": [],
       "entries": [
         {
           "key": "/",
-          "n": 2
-        },
-        {
-          "key": "/consulting/about/",
-          "n": 1
+          "n": 4
         }
       ],
       "exits": [
         {
           "key": "/",
-          "n": 2
-        },
-        {
-          "key": "/consulting/about/",
-          "n": 1
+          "n": 4
         }
       ],
       "sources": [
@@ -201,20 +185,20 @@
         },
         {
           "key": "search",
-          "n": 1
+          "n": 2
         }
       ],
       "referrers": [
         {
-          "key": "google.com",
-          "n": 1
+          "key": "duckduckgo.com",
+          "n": 2
         }
       ],
       "campaigns": [],
       "countries": [
         {
           "key": "US",
-          "n": 3
+          "n": 4
         }
       ],
       "cities": [
@@ -223,14 +207,14 @@
           "n": 2
         },
         {
-          "key": "Bala Cynwyd, Pennsylvania",
-          "n": 1
+          "key": "Bay City, Michigan",
+          "n": 2
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 3
+          "n": 4
         }
       ],
       "states": [
@@ -239,32 +223,37 @@
           "n": 2
         },
         {
-          "key": "Pennsylvania",
-          "n": 1
+          "key": "Michigan",
+          "n": 2
         }
       ],
       "devices": [
         {
           "key": "mobile",
-          "n": 3
+          "n": 4
         }
       ],
       "browsers": [
         {
           "key": "Safari",
-          "n": 3
+          "n": 4
         }
       ],
       "systems": [
         {
           "key": "iOS",
-          "n": 3
+          "n": 4
         }
       ],
       "contactsBySource": [],
       "contactsByPage": [],
       "contactsByEntry": [],
-      "links": [],
+      "links": [
+        {
+          "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
+          "n": 1
+        }
+      ],
       "internalLinks": [],
       "dataCenter": {
         "views": 0,
@@ -276,32 +265,27 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-11-22T16:54:23.289Z",
-      "to": "2026-11-29T16:54:23.289Z",
+      "from": "2026-11-23T01:54:39.628Z",
+      "to": "2026-11-30T01:54:39.628Z",
       "available": true,
       "granularity": "day",
       "totals": {
         "views": 46,
-        "clicks": 23,
-        "links": 4,
+        "clicks": 24,
+        "links": 5,
         "visitors": 32,
         "contacts": 6,
         "contactVisitors": 3,
-        "days": 8,
+        "days": 7,
         "medianPagesPerVisit": 1,
-        "medianDepth": 54,
+        "medianDepth": 51,
         "medianSecs": 12
       },
       "series": [
         {
-          "d": "2026-11-22",
-          "views": 1,
-          "visitors": 1
-        },
-        {
           "d": "2026-11-23",
-          "views": 11,
-          "visitors": 4
+          "views": 10,
+          "visitors": 3
         },
         {
           "d": "2026-11-24",
@@ -330,8 +314,8 @@
         },
         {
           "d": "2026-11-29",
-          "views": 2,
-          "visitors": 2
+          "views": 4,
+          "visitors": 4
         }
       ],
       "pages": [
@@ -339,9 +323,9 @@
           "key": "/",
           "n": 27,
           "visitors": 25,
-          "depth": 44,
+          "depth": 40,
           "secs": 8,
-          "measured": 19
+          "measured": 20
         },
         {
           "key": "/consulting/",
@@ -453,7 +437,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 22
+          "n": 21
         },
         {
           "key": "internal",
@@ -461,7 +445,7 @@
         },
         {
           "key": "search",
-          "n": 11
+          "n": 12
         }
       ],
       "referrers": [
@@ -471,11 +455,11 @@
         },
         {
           "key": "google.com",
-          "n": 10
+          "n": 9
         },
         {
           "key": "duckduckgo.com",
-          "n": 1
+          "n": 3
         }
       ],
       "campaigns": [],
@@ -539,12 +523,8 @@
           "n": 2
         },
         {
-          "key": "Bayonne, New Jersey",
-          "n": 1
-        },
-        {
-          "key": "Yonkers, New York",
-          "n": 1
+          "key": "Bay City, Michigan",
+          "n": 2
         },
         {
           "key": "Doha, Baladiyat ad Dawhah",
@@ -585,6 +565,10 @@
         {
           "key": "Pittsburgh, Pennsylvania",
           "n": 1
+        },
+        {
+          "key": "Water Mill, New York",
+          "n": 1
         }
       ],
       "mapCountries": [
@@ -620,7 +604,7 @@
         },
         {
           "key": "New York",
-          "n": 8
+          "n": 7
         },
         {
           "key": "California",
@@ -639,8 +623,8 @@
           "n": 2
         },
         {
-          "key": "New Jersey",
-          "n": 1
+          "key": "Michigan",
+          "n": 2
         },
         {
           "key": "Arkansas",
@@ -662,21 +646,21 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 34
+          "n": 33
         },
         {
           "key": "mobile",
-          "n": 12
+          "n": 13
         }
       ],
       "browsers": [
         {
-          "key": "Chrome",
-          "n": 22
+          "key": "Safari",
+          "n": 21
         },
         {
-          "key": "Safari",
-          "n": 20
+          "key": "Chrome",
+          "n": 21
         },
         {
           "key": "Edge",
@@ -694,7 +678,7 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 18
+          "n": 17
         },
         {
           "key": "Windows",
@@ -702,7 +686,7 @@
         },
         {
           "key": "iOS",
-          "n": 11
+          "n": 12
         },
         {
           "key": "Linux",
@@ -753,11 +737,11 @@
       ],
       "links": [
         {
-          "key": "https://educatorsnotebook.com/subscribe/",
-          "n": 1
+          "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
+          "n": 2
         },
         {
-          "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
+          "key": "https://educatorsnotebook.com/subscribe/",
           "n": 1
         },
         {
@@ -801,15 +785,15 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-10-30T16:54:23.289Z",
-      "to": "2026-11-29T16:54:23.289Z",
+      "from": "2026-10-31T01:54:39.628Z",
+      "to": "2026-11-30T01:54:39.628Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 308,
-        "clicks": 151,
-        "links": 44,
-        "visitors": 205,
+        "views": 310,
+        "clicks": 152,
+        "links": 45,
+        "visitors": 207,
         "contacts": 22,
         "contactVisitors": 16,
         "days": 30,
@@ -965,18 +949,18 @@
         },
         {
           "d": "2026-11-29",
-          "views": 2,
-          "visitors": 2
+          "views": 4,
+          "visitors": 4
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 167,
-          "visitors": 151,
-          "depth": 51,
+          "n": 169,
+          "visitors": 153,
+          "depth": 50,
           "secs": 10,
-          "measured": 141
+          "measured": 143
         },
         {
           "key": "/consulting/",
@@ -1084,7 +1068,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 148
+          "n": 150
         },
         {
           "key": "/consulting/about/",
@@ -1110,7 +1094,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 128
+          "n": 130
         },
         {
           "key": "/consulting/about/",
@@ -1140,7 +1124,7 @@
         },
         {
           "key": "search",
-          "n": 101
+          "n": 103
         },
         {
           "key": "internal",
@@ -1166,7 +1150,7 @@
         },
         {
           "key": "duckduckgo.com",
-          "n": 5
+          "n": 7
         },
         {
           "key": "youtube.com",
@@ -1185,7 +1169,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 280
+          "n": 282
         },
         {
           "key": "PK",
@@ -1321,7 +1305,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 280
+          "n": 282
         },
         {
           "key": "PK",
@@ -1414,15 +1398,15 @@
           "n": 10
         },
         {
+          "key": "Michigan",
+          "n": 7
+        },
+        {
           "key": "Texas",
           "n": 6
         },
         {
           "key": "Hawaii",
-          "n": 5
-        },
-        {
-          "key": "Michigan",
           "n": 5
         },
         {
@@ -1509,7 +1493,7 @@
         },
         {
           "key": "mobile",
-          "n": 80
+          "n": 82
         },
         {
           "key": "tablet",
@@ -1523,7 +1507,7 @@
         },
         {
           "key": "Safari",
-          "n": 92
+          "n": 94
         },
         {
           "key": "Edge",
@@ -1545,7 +1529,7 @@
         },
         {
           "key": "iOS",
-          "n": 79
+          "n": 81
         },
         {
           "key": "Windows",
@@ -1628,11 +1612,11 @@
           "n": 16
         },
         {
-          "key": "https://www.solutiontree.com/irreplaceable.html",
-          "n": 4
+          "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
+          "n": 5
         },
         {
-          "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
+          "key": "https://www.solutiontree.com/irreplaceable.html",
           "n": 4
         },
         {
@@ -1712,15 +1696,15 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-11-29T16:54:23.289Z",
-      "to": "2026-11-29T16:54:23.289Z",
+      "from": "2025-11-30T01:54:39.628Z",
+      "to": "2026-11-30T01:54:39.628Z",
       "available": false,
       "granularity": "day",
       "totals": {
-        "views": 657,
-        "clicks": 339,
-        "links": 114,
-        "visitors": 428,
+        "views": 659,
+        "clicks": 340,
+        "links": 115,
+        "visitors": 430,
         "contacts": 28,
         "contactVisitors": 20,
         "days": 57,
@@ -2011,18 +1995,18 @@
         },
         {
           "d": "2026-11-29",
-          "views": 2,
-          "visitors": 2
+          "views": 4,
+          "visitors": 4
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 384,
-          "visitors": 350,
+          "n": 386,
+          "visitors": 352,
           "depth": 49,
           "secs": 10,
-          "measured": 323
+          "measured": 325
         },
         {
           "key": "/consulting/",
@@ -2130,7 +2114,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 346
+          "n": 348
         },
         {
           "key": "/consulting/",
@@ -2156,7 +2140,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 286
+          "n": 288
         },
         {
           "key": "/consulting/about/",
@@ -2182,7 +2166,7 @@
       "sources": [
         {
           "key": "search",
-          "n": 243
+          "n": 245
         },
         {
           "key": "internal",
@@ -2212,7 +2196,7 @@
         },
         {
           "key": "duckduckgo.com",
-          "n": 10
+          "n": 12
         },
         {
           "key": "bing.com",
@@ -2235,7 +2219,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 600
+          "n": 602
         },
         {
           "key": "PK",
@@ -2395,7 +2379,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 600
+          "n": 602
         },
         {
           "key": "PK",
@@ -2532,12 +2516,12 @@
           "n": 11
         },
         {
-          "key": "Iowa",
-          "n": 9
+          "key": "Michigan",
+          "n": 10
         },
         {
-          "key": "Michigan",
-          "n": 8
+          "key": "Iowa",
+          "n": 9
         },
         {
           "key": "Rhode Island",
@@ -2627,7 +2611,7 @@
         },
         {
           "key": "mobile",
-          "n": 200
+          "n": 202
         },
         {
           "key": "tablet",
@@ -2641,7 +2625,7 @@
         },
         {
           "key": "Safari",
-          "n": 215
+          "n": 217
         },
         {
           "key": "Firefox",
@@ -2667,7 +2651,7 @@
         },
         {
           "key": "iOS",
-          "n": 183
+          "n": 185
         },
         {
           "key": "Windows",
@@ -2759,7 +2743,7 @@
         },
         {
           "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
-          "n": 13
+          "n": 14
         },
         {
           "key": "https://exercisesfortherecoveryofchildhood.com/",
@@ -2839,14 +2823,14 @@
       "label": "All time",
       "short": "All",
       "from": "2026-10-04T07:39:33.300Z",
-      "to": "2026-11-29T16:54:23.289Z",
+      "to": "2026-11-30T01:54:39.628Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 657,
-        "clicks": 339,
-        "links": 114,
-        "visitors": 428,
+        "views": 659,
+        "clicks": 340,
+        "links": 115,
+        "visitors": 430,
         "contacts": 28,
         "contactVisitors": 20,
         "days": 57,
@@ -3137,18 +3121,18 @@
         },
         {
           "d": "2026-11-29",
-          "views": 2,
-          "visitors": 2
+          "views": 4,
+          "visitors": 4
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 384,
-          "visitors": 350,
+          "n": 386,
+          "visitors": 352,
           "depth": 49,
           "secs": 10,
-          "measured": 323
+          "measured": 325
         },
         {
           "key": "/consulting/",
@@ -3256,7 +3240,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 346
+          "n": 348
         },
         {
           "key": "/consulting/",
@@ -3282,7 +3266,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 286
+          "n": 288
         },
         {
           "key": "/consulting/about/",
@@ -3308,7 +3292,7 @@
       "sources": [
         {
           "key": "search",
-          "n": 243
+          "n": 245
         },
         {
           "key": "internal",
@@ -3338,7 +3322,7 @@
         },
         {
           "key": "duckduckgo.com",
-          "n": 10
+          "n": 12
         },
         {
           "key": "bing.com",
@@ -3361,7 +3345,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 600
+          "n": 602
         },
         {
           "key": "PK",
@@ -3521,7 +3505,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 600
+          "n": 602
         },
         {
           "key": "PK",
@@ -3658,12 +3642,12 @@
           "n": 11
         },
         {
-          "key": "Iowa",
-          "n": 9
+          "key": "Michigan",
+          "n": 10
         },
         {
-          "key": "Michigan",
-          "n": 8
+          "key": "Iowa",
+          "n": 9
         },
         {
           "key": "Rhode Island",
@@ -3753,7 +3737,7 @@
         },
         {
           "key": "mobile",
-          "n": 200
+          "n": 202
         },
         {
           "key": "tablet",
@@ -3767,7 +3751,7 @@
         },
         {
           "key": "Safari",
-          "n": 215
+          "n": 217
         },
         {
           "key": "Firefox",
@@ -3793,7 +3777,7 @@
         },
         {
           "key": "iOS",
-          "n": 183
+          "n": 185
         },
         {
           "key": "Windows",
@@ -3885,7 +3869,7 @@
         },
         {
           "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
-          "n": 13
+          "n": 14
         },
         {
           "key": "https://exercisesfortherecoveryofchildhood.com/",
