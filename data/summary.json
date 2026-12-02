@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T05:41:28.105Z",
+  "generated": "2026-12-02T16:04:47.875Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -10,85 +10,30 @@
   ],
   "span": {
     "first": "2026-10-04T07:39:33.300Z",
-    "days": 59
+    "days": 60
   },
   "ranges": {
     "24h": {
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-01T05:41:28.105Z",
-      "to": "2026-12-02T05:41:28.105Z",
+      "from": "2026-12-01T16:04:47.875Z",
+      "to": "2026-12-02T16:04:47.875Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 15,
+        "views": 1,
         "clicks": 0,
         "links": 0,
-        "visitors": 15,
+        "visitors": 1,
         "contacts": 0,
         "contactVisitors": 0,
         "days": 1,
         "medianPagesPerVisit": 1,
-        "medianDepth": 34,
-        "medianSecs": 1
+        "medianDepth": 74,
+        "medianSecs": 9
       },
       "series": [
-        {
-          "t": "2026-12-01T06:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T07:00:00.000Z",
-          "views": 14,
-          "visitors": 14
-        },
-        {
-          "t": "2026-12-01T08:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T09:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "t": "2026-12-01T10:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T11:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T12:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T13:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T14:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T15:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-01T16:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-12-01T17:00:00.000Z",
           "views": 0,
@@ -153,116 +98,87 @@
           "t": "2026-12-02T05:00:00.000Z",
           "views": 0,
           "visitors": 0
+        },
+        {
+          "t": "2026-12-02T06:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-02T07:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-02T08:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-02T09:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-02T10:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-02T11:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-02T12:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-02T13:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-02T14:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-02T15:00:00.000Z",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "t": "2026-12-02T16:00:00.000Z",
+          "views": 0,
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 5,
-          "visitors": 5,
-          "depth": 28,
-          "secs": 1,
-          "measured": 5
-        },
-        {
-          "key": "/consulting/",
-          "n": 2,
-          "visitors": 2,
-          "depth": 53,
-          "secs": 1,
-          "measured": 2
-        },
-        {
-          "key": "/consulting/writing/",
-          "n": 2,
-          "visitors": 2,
-          "depth": 33,
-          "secs": 1,
-          "measured": 2
-        },
-        {
-          "key": "/consulting/schools/",
-          "n": 2,
-          "visitors": 2,
-          "depth": 32,
-          "secs": 0,
-          "measured": 2
-        },
-        {
-          "key": "/consulting/speaking/",
-          "n": 2,
-          "visitors": 2,
-          "depth": 43,
-          "secs": 1,
-          "measured": 2
-        },
-        {
-          "key": "/consulting/about/",
-          "n": 2,
-          "visitors": 2,
-          "depth": 48,
-          "secs": 1,
-          "measured": 2
+          "n": 1,
+          "visitors": 1,
+          "depth": 74,
+          "secs": 9,
+          "measured": 1
         }
       ],
       "journeys": [],
       "entries": [
         {
           "key": "/",
-          "n": 5
-        },
-        {
-          "key": "/consulting/",
-          "n": 2
-        },
-        {
-          "key": "/consulting/writing/",
-          "n": 2
-        },
-        {
-          "key": "/consulting/schools/",
-          "n": 2
-        },
-        {
-          "key": "/consulting/speaking/",
-          "n": 2
-        },
-        {
-          "key": "/consulting/about/",
-          "n": 2
+          "n": 1
         }
       ],
       "exits": [
         {
           "key": "/",
-          "n": 5
-        },
-        {
-          "key": "/consulting/",
-          "n": 2
-        },
-        {
-          "key": "/consulting/writing/",
-          "n": 2
-        },
-        {
-          "key": "/consulting/schools/",
-          "n": 2
-        },
-        {
-          "key": "/consulting/speaking/",
-          "n": 2
-        },
-        {
-          "key": "/consulting/about/",
-          "n": 2
+          "n": 1
         }
       ],
       "sources": [
-        {
-          "key": "direct",
-          "n": 14
-        },
         {
           "key": "search",
           "n": 1
@@ -270,7 +186,7 @@
       ],
       "referrers": [
         {
-          "key": "google.com",
+          "key": "duckduckgo.com",
           "n": 1
         }
       ],
@@ -278,57 +194,37 @@
       "countries": [
         {
           "key": "PL",
-          "n": 14
-        },
-        {
-          "key": "IT",
           "n": 1
         }
       ],
       "cities": [
         {
-          "key": "Gdynia, Pomerania",
-          "n": 14
-        },
-        {
-          "key": "Santa Maria degli Angeli, Umbria",
+          "key": "Wrocław, Lower Silesia",
           "n": 1
         }
       ],
       "mapCountries": [
         {
           "key": "PL",
-          "n": 14
-        },
-        {
-          "key": "IT",
           "n": 1
         }
       ],
       "states": [],
       "devices": [
         {
-          "key": "desktop",
-          "n": 15
+          "key": "tablet",
+          "n": 1
         }
       ],
       "browsers": [
         {
-          "key": "Chrome",
-          "n": 14
-        },
-        {
-          "key": "Edge",
+          "key": "Safari",
           "n": 1
         }
       ],
       "systems": [
         {
-          "key": "macOS",
-          "n": 14
-        },
-        {
-          "key": "Windows",
+          "key": "iOS",
           "n": 1
         }
       ],
@@ -347,21 +243,21 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-11-25T05:41:28.105Z",
-      "to": "2026-12-02T05:41:28.105Z",
+      "from": "2026-11-25T16:04:47.875Z",
+      "to": "2026-12-02T16:04:47.875Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 40,
+        "views": 41,
         "clicks": 12,
         "links": 3,
-        "visitors": 36,
+        "visitors": 37,
         "contacts": 5,
         "contactVisitors": 2,
-        "days": 7,
+        "days": 8,
         "medianPagesPerVisit": 1,
-        "medianDepth": 44,
-        "medianSecs": 3
+        "medianDepth": 46,
+        "medianSecs": 4
       },
       "series": [
         {
@@ -398,16 +294,21 @@
           "d": "2026-12-01",
           "views": 15,
           "visitors": 15
+        },
+        {
+          "d": "2026-12-02",
+          "views": 1,
+          "visitors": 1
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 21,
-          "visitors": 21,
-          "depth": 38,
+          "n": 22,
+          "visitors": 22,
+          "depth": 40,
           "secs": 8,
-          "measured": 14
+          "measured": 15
         },
         {
           "key": "/consulting/",
@@ -467,7 +368,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 21
+          "n": 22
         },
         {
           "key": "/consulting/",
@@ -493,7 +394,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 18
+          "n": 19
         },
         {
           "key": "/consulting/",
@@ -523,7 +424,7 @@
         },
         {
           "key": "search",
-          "n": 10
+          "n": 11
         },
         {
           "key": "internal",
@@ -541,7 +442,7 @@
         },
         {
           "key": "duckduckgo.com",
-          "n": 3
+          "n": 4
         }
       ],
       "campaigns": [],
@@ -552,7 +453,7 @@
         },
         {
           "key": "PL",
-          "n": 14
+          "n": 15
         },
         {
           "key": "AE",
@@ -631,6 +532,10 @@
         {
           "key": "Santa Maria degli Angeli, Umbria",
           "n": 1
+        },
+        {
+          "key": "Wrocław, Lower Silesia",
+          "n": 1
         }
       ],
       "mapCountries": [
@@ -640,7 +545,7 @@
         },
         {
           "key": "PL",
-          "n": 14
+          "n": 15
         },
         {
           "key": "AE",
@@ -701,6 +606,10 @@
         {
           "key": "mobile",
           "n": 10
+        },
+        {
+          "key": "tablet",
+          "n": 1
         }
       ],
       "browsers": [
@@ -710,7 +619,7 @@
         },
         {
           "key": "Safari",
-          "n": 10
+          "n": 11
         },
         {
           "key": "Edge",
@@ -728,7 +637,7 @@
         },
         {
           "key": "iOS",
-          "n": 10
+          "n": 11
         },
         {
           "key": "Windows",
@@ -803,20 +712,20 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-02T05:41:28.105Z",
-      "to": "2026-12-02T05:41:28.105Z",
+      "from": "2026-11-02T16:04:47.875Z",
+      "to": "2026-12-02T16:04:47.875Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 328,
+        "views": 329,
         "clicks": 154,
         "links": 46,
-        "visitors": 223,
+        "visitors": 224,
         "contacts": 22,
         "contactVisitors": 16,
-        "days": 30,
+        "days": 31,
         "medianPagesPerVisit": 1,
-        "medianDepth": 58,
+        "medianDepth": 59,
         "medianSecs": 11
       },
       "series": [
@@ -969,16 +878,21 @@
           "d": "2026-12-01",
           "views": 15,
           "visitors": 15
+        },
+        {
+          "d": "2026-12-02",
+          "views": 1,
+          "visitors": 1
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 176,
-          "visitors": 159,
-          "depth": 47,
+          "n": 177,
+          "visitors": 160,
+          "depth": 48,
           "secs": 10,
-          "measured": 149
+          "measured": 150
         },
         {
           "key": "/consulting/",
@@ -1086,7 +1000,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 156
+          "n": 157
         },
         {
           "key": "/consulting/about/",
@@ -1112,7 +1026,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 135
+          "n": 136
         },
         {
           "key": "/consulting/about/",
@@ -1142,7 +1056,7 @@
         },
         {
           "key": "search",
-          "n": 105
+          "n": 106
         },
         {
           "key": "internal",
@@ -1168,7 +1082,7 @@
         },
         {
           "key": "duckduckgo.com",
-          "n": 7
+          "n": 8
         },
         {
           "key": "youtube.com",
@@ -1191,7 +1105,7 @@
         },
         {
           "key": "PL",
-          "n": 14
+          "n": 15
         },
         {
           "key": "PK",
@@ -1335,7 +1249,7 @@
         },
         {
           "key": "PL",
-          "n": 14
+          "n": 15
         },
         {
           "key": "PK",
@@ -1531,7 +1445,7 @@
         },
         {
           "key": "tablet",
-          "n": 5
+          "n": 6
         }
       ],
       "browsers": [
@@ -1541,7 +1455,7 @@
         },
         {
           "key": "Safari",
-          "n": 94
+          "n": 95
         },
         {
           "key": "Edge",
@@ -1563,7 +1477,7 @@
         },
         {
           "key": "iOS",
-          "n": 82
+          "n": 83
         },
         {
           "key": "Windows",
@@ -1730,20 +1644,20 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-02T05:41:28.105Z",
-      "to": "2026-12-02T05:41:28.105Z",
+      "from": "2025-12-02T16:04:47.875Z",
+      "to": "2026-12-02T16:04:47.875Z",
       "available": false,
       "granularity": "day",
       "totals": {
-        "views": 679,
+        "views": 680,
         "clicks": 342,
         "links": 116,
-        "visitors": 448,
+        "visitors": 449,
         "contacts": 28,
         "contactVisitors": 20,
-        "days": 59,
+        "days": 60,
         "medianPagesPerVisit": 1,
-        "medianDepth": 61,
+        "medianDepth": 62,
         "medianSecs": 11
       },
       "series": [
@@ -2041,16 +1955,21 @@
           "d": "2026-12-01",
           "views": 15,
           "visitors": 15
+        },
+        {
+          "d": "2026-12-02",
+          "views": 1,
+          "visitors": 1
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 395,
-          "visitors": 360,
+          "n": 396,
+          "visitors": 361,
           "depth": 48,
           "secs": 10,
-          "measured": 332
+          "measured": 333
         },
         {
           "key": "/consulting/",
@@ -2158,7 +2077,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 356
+          "n": 357
         },
         {
           "key": "/consulting/",
@@ -2184,7 +2103,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 295
+          "n": 296
         },
         {
           "key": "/consulting/about/",
@@ -2210,7 +2129,7 @@
       "sources": [
         {
           "key": "search",
-          "n": 248
+          "n": 249
         },
         {
           "key": "internal",
@@ -2240,7 +2159,7 @@
         },
         {
           "key": "duckduckgo.com",
-          "n": 12
+          "n": 13
         },
         {
           "key": "bing.com",
@@ -2267,7 +2186,7 @@
         },
         {
           "key": "PL",
-          "n": 15
+          "n": 16
         },
         {
           "key": "PK",
@@ -2431,7 +2350,7 @@
         },
         {
           "key": "PL",
-          "n": 15
+          "n": 16
         },
         {
           "key": "PK",
@@ -2667,7 +2586,7 @@
         },
         {
           "key": "tablet",
-          "n": 9
+          "n": 10
         }
       ],
       "browsers": [
@@ -2677,7 +2596,7 @@
         },
         {
           "key": "Safari",
-          "n": 218
+          "n": 219
         },
         {
           "key": "Firefox",
@@ -2703,7 +2622,7 @@
         },
         {
           "key": "iOS",
-          "n": 186
+          "n": 187
         },
         {
           "key": "Windows",
@@ -2875,19 +2794,19 @@
       "label": "All time",
       "short": "All",
       "from": "2026-10-04T07:39:33.300Z",
-      "to": "2026-12-02T05:41:28.105Z",
+      "to": "2026-12-02T16:04:47.875Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 679,
+        "views": 680,
         "clicks": 342,
         "links": 116,
-        "visitors": 448,
+        "visitors": 449,
         "contacts": 28,
         "contactVisitors": 20,
-        "days": 59,
+        "days": 60,
         "medianPagesPerVisit": 1,
-        "medianDepth": 61,
+        "medianDepth": 62,
         "medianSecs": 11
       },
       "series": [
@@ -3185,16 +3104,21 @@
           "d": "2026-12-01",
           "views": 15,
           "visitors": 15
+        },
+        {
+          "d": "2026-12-02",
+          "views": 1,
+          "visitors": 1
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 395,
-          "visitors": 360,
+          "n": 396,
+          "visitors": 361,
           "depth": 48,
           "secs": 10,
-          "measured": 332
+          "measured": 333
         },
         {
           "key": "/consulting/",
@@ -3302,7 +3226,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 356
+          "n": 357
         },
         {
           "key": "/consulting/",
@@ -3328,7 +3252,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 295
+          "n": 296
         },
         {
           "key": "/consulting/about/",
@@ -3354,7 +3278,7 @@
       "sources": [
         {
           "key": "search",
-          "n": 248
+          "n": 249
         },
         {
           "key": "internal",
@@ -3384,7 +3308,7 @@
         },
         {
           "key": "duckduckgo.com",
-          "n": 12
+          "n": 13
         },
         {
           "key": "bing.com",
@@ -3411,7 +3335,7 @@
         },
         {
           "key": "PL",
-          "n": 15
+          "n": 16
         },
         {
           "key": "PK",
@@ -3575,7 +3499,7 @@
         },
         {
           "key": "PL",
-          "n": 15
+          "n": 16
         },
         {
           "key": "PK",
@@ -3811,7 +3735,7 @@
         },
         {
           "key": "tablet",
-          "n": 9
+          "n": 10
         }
       ],
       "browsers": [
@@ -3821,7 +3745,7 @@
         },
         {
           "key": "Safari",
-          "n": 218
+          "n": 219
         },
         {
           "key": "Firefox",
@@ -3847,7 +3771,7 @@
         },
         {
           "key": "iOS",
-          "n": 186
+          "n": 187
         },
         {
           "key": "Windows",
