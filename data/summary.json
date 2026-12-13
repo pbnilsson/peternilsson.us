@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T23:58:49.043Z",
+  "generated": "2026-12-13T08:32:08.520Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -10,49 +10,263 @@
   ],
   "span": {
     "first": "2026-10-04T07:39:33.300Z",
-    "days": 70
+    "days": 71
   },
   "ranges": {
     "24h": {
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-11T23:58:49.043Z",
-      "to": "2026-12-12T23:58:49.043Z",
+      "from": "2026-12-12T08:32:08.520Z",
+      "to": "2026-12-13T08:32:08.520Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 0,
-        "clicks": 0,
+        "views": 3,
+        "clicks": 1,
         "links": 0,
-        "visitors": 0,
+        "visitors": 2,
         "contacts": 0,
         "contactVisitors": 0,
-        "days": 0,
-        "medianPagesPerVisit": null,
-        "medianDepth": null,
-        "medianSecs": null
+        "days": 1,
+        "medianPagesPerVisit": 1,
+        "medianDepth": 61,
+        "medianSecs": 13
       },
-      "series": [],
-      "pages": [],
+      "series": [
+        {
+          "t": "2026-12-12T09:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T10:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T11:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T12:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T13:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T14:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T15:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T16:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T17:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T18:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T19:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T20:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T21:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T22:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-12T23:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-13T00:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-13T01:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-13T02:00:00.000Z",
+          "views": 2,
+          "visitors": 1
+        },
+        {
+          "t": "2026-12-13T03:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-13T04:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-13T05:00:00.000Z",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "t": "2026-12-13T06:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-13T07:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-13T08:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        }
+      ],
+      "pages": [
+        {
+          "key": "/",
+          "n": 3,
+          "visitors": 2,
+          "depth": 61,
+          "secs": 13,
+          "measured": 2
+        }
+      ],
       "journeys": [],
-      "entries": [],
-      "exits": [],
-      "sources": [],
-      "referrers": [],
+      "entries": [
+        {
+          "key": "/",
+          "n": 2
+        }
+      ],
+      "exits": [
+        {
+          "key": "/",
+          "n": 2
+        }
+      ],
+      "sources": [
+        {
+          "key": "direct",
+          "n": 2
+        },
+        {
+          "key": "internal",
+          "n": 1
+        }
+      ],
+      "referrers": [
+        {
+          "key": "peternilsson.us",
+          "n": 1
+        }
+      ],
       "campaigns": [],
-      "countries": [],
-      "cities": [],
-      "mapCountries": [],
-      "states": [],
-      "devices": [],
-      "browsers": [],
-      "systems": [],
+      "countries": [
+        {
+          "key": "US",
+          "n": 2
+        },
+        {
+          "key": "LT",
+          "n": 1
+        }
+      ],
+      "cities": [
+        {
+          "key": "Rochester, New York",
+          "n": 2
+        },
+        {
+          "key": "Vilnius, Vilnius",
+          "n": 1
+        }
+      ],
+      "mapCountries": [
+        {
+          "key": "US",
+          "n": 2
+        },
+        {
+          "key": "LT",
+          "n": 1
+        }
+      ],
+      "states": [
+        {
+          "key": "New York",
+          "n": 2
+        }
+      ],
+      "devices": [
+        {
+          "key": "desktop",
+          "n": 3
+        }
+      ],
+      "browsers": [
+        {
+          "key": "Safari",
+          "n": 2
+        },
+        {
+          "key": "Chrome",
+          "n": 1
+        }
+      ],
+      "systems": [
+        {
+          "key": "macOS",
+          "n": 2
+        },
+        {
+          "key": "Linux",
+          "n": 1
+        }
+      ],
       "contactsBySource": [],
       "contactsByPage": [],
       "contactsByEntry": [],
       "links": [],
-      "internalLinks": [],
+      "internalLinks": [
+        {
+          "key": "https://peternilsson.us/",
+          "n": 1
+        }
+      ],
       "dataCenter": {
         "views": 0,
         "visits": 0,
@@ -63,18 +277,18 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-05T23:58:49.043Z",
-      "to": "2026-12-12T23:58:49.043Z",
+      "from": "2026-12-06T08:32:08.520Z",
+      "to": "2026-12-13T08:32:08.520Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 61,
-        "clicks": 41,
+        "views": 64,
+        "clicks": 42,
         "links": 18,
-        "visitors": 40,
+        "visitors": 42,
         "contacts": 4,
         "contactVisitors": 2,
-        "days": 6,
+        "days": 8,
         "medianPagesPerVisit": 1,
         "medianDepth": 47,
         "medianSecs": 11
@@ -109,16 +323,26 @@
           "d": "2026-12-11",
           "views": 12,
           "visitors": 6
+        },
+        {
+          "d": "2026-12-12",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-13",
+          "views": 3,
+          "visitors": 2
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 38,
-          "visitors": 35,
+          "n": 41,
+          "visitors": 37,
           "depth": 35,
           "secs": 8,
-          "measured": 36
+          "measured": 38
         },
         {
           "key": "/consulting/",
@@ -194,7 +418,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 35
+          "n": 37
         },
         {
           "key": "/consulting/about/",
@@ -216,7 +440,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 23
+          "n": 25
         },
         {
           "key": "/consulting/",
@@ -246,11 +470,11 @@
         },
         {
           "key": "internal",
-          "n": 21
+          "n": 22
         },
         {
           "key": "direct",
-          "n": 14
+          "n": 16
         },
         {
           "key": "referral",
@@ -264,7 +488,7 @@
         },
         {
           "key": "peternilsson.us",
-          "n": 21
+          "n": 22
         },
         {
           "key": "aocr.org",
@@ -279,7 +503,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 54
+          "n": 56
         },
         {
           "key": "SG",
@@ -295,6 +519,10 @@
         },
         {
           "key": "GB",
+          "n": 1
+        },
+        {
+          "key": "LT",
           "n": 1
         }
       ],
@@ -356,6 +584,10 @@
           "n": 2
         },
         {
+          "key": "Rochester, New York",
+          "n": 2
+        },
+        {
           "key": "Vineyard Haven, Massachusetts",
           "n": 1
         },
@@ -374,16 +606,12 @@
         {
           "key": "Manchester, England",
           "n": 1
-        },
-        {
-          "key": "Bedford, New York",
-          "n": 1
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 54
+          "n": 56
         },
         {
           "key": "SG",
@@ -400,6 +628,10 @@
         {
           "key": "GB",
           "n": 1
+        },
+        {
+          "key": "LT",
+          "n": 1
         }
       ],
       "states": [
@@ -409,7 +641,7 @@
         },
         {
           "key": "New York",
-          "n": 13
+          "n": 15
         },
         {
           "key": "Rhode Island",
@@ -455,7 +687,7 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 55
+          "n": 58
         },
         {
           "key": "mobile",
@@ -465,11 +697,11 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 55
+          "n": 56
         },
         {
           "key": "Safari",
-          "n": 5
+          "n": 7
         },
         {
           "key": "Firefox",
@@ -479,7 +711,7 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 33
+          "n": 35
         },
         {
           "key": "Windows",
@@ -491,7 +723,7 @@
         },
         {
           "key": "Linux",
-          "n": 4
+          "n": 5
         }
       ],
       "contactsBySource": [
@@ -573,7 +805,7 @@
         },
         {
           "key": "https://peternilsson.us/",
-          "n": 3
+          "n": 4
         },
         {
           "key": "https://peternilsson.us/consulting/about/",
@@ -598,27 +830,27 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-12T23:58:49.043Z",
-      "to": "2026-12-12T23:58:49.043Z",
+      "from": "2026-11-13T08:32:08.520Z",
+      "to": "2026-12-13T08:32:08.520Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 280,
+        "views": 281,
         "clicks": 141,
-        "links": 53,
-        "visitors": 193,
+        "links": 52,
+        "visitors": 194,
         "contacts": 18,
         "contactVisitors": 12,
-        "days": 29,
+        "days": 31,
         "medianPagesPerVisit": 1,
-        "medianDepth": 53,
+        "medianDepth": 50,
         "medianSecs": 11
       },
       "series": [
         {
           "d": "2026-11-13",
-          "views": 24,
-          "visitors": 14
+          "views": 22,
+          "visitors": 13
         },
         {
           "d": "2026-11-14",
@@ -759,16 +991,26 @@
           "d": "2026-12-11",
           "views": 12,
           "visitors": 6
+        },
+        {
+          "d": "2026-12-12",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-13",
+          "views": 3,
+          "visitors": 2
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 170,
-          "visitors": 153,
+          "n": 172,
+          "visitors": 154,
           "depth": 44,
-          "secs": 10,
-          "measured": 146
+          "secs": 9,
+          "measured": 147
         },
         {
           "key": "/consulting/",
@@ -780,11 +1022,11 @@
         },
         {
           "key": "/consulting/about/",
-          "n": 28,
-          "visitors": 26,
-          "depth": 79,
+          "n": 27,
+          "visitors": 25,
+          "depth": 78,
           "secs": 19,
-          "measured": 27
+          "measured": 26
         },
         {
           "key": "/consulting/writing/",
@@ -823,10 +1065,6 @@
         {
           "key": "/ → /consulting/writing/",
           "n": 3
-        },
-        {
-          "key": "/ → /consulting/about/",
-          "n": 2
         },
         {
           "key": "/consulting/writing/ → /",
@@ -871,12 +1109,16 @@
         {
           "key": "/consulting/about/ → /consulting/schools/ → /consulting/ → /consulting/about/",
           "n": 1
+        },
+        {
+          "key": "/consulting/about/ → /consulting/speaking/",
+          "n": 1
         }
       ],
       "entries": [
         {
           "key": "/",
-          "n": 150
+          "n": 151
         },
         {
           "key": "/consulting/about/",
@@ -902,7 +1144,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 124
+          "n": 126
         },
         {
           "key": "/consulting/",
@@ -910,7 +1152,7 @@
         },
         {
           "key": "/consulting/about/",
-          "n": 23
+          "n": 22
         },
         {
           "key": "/consulting/writing/",
@@ -927,16 +1169,16 @@
       ],
       "sources": [
         {
-          "key": "search",
-          "n": 102
+          "key": "direct",
+          "n": 103
         },
         {
-          "key": "direct",
-          "n": 101
+          "key": "search",
+          "n": 100
         },
         {
           "key": "internal",
-          "n": 76
+          "n": 77
         },
         {
           "key": "referral",
@@ -946,11 +1188,11 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 97
+          "n": 95
         },
         {
           "key": "peternilsson.us",
-          "n": 76
+          "n": 77
         },
         {
           "key": "duckduckgo.com",
@@ -1021,6 +1263,10 @@
         },
         {
           "key": "CA",
+          "n": 1
+        },
+        {
+          "key": "LT",
           "n": 1
         }
       ],
@@ -1162,6 +1408,10 @@
         {
           "key": "CA",
           "n": 1
+        },
+        {
+          "key": "LT",
+          "n": 1
         }
       ],
       "states": [
@@ -1171,7 +1421,7 @@
         },
         {
           "key": "New York",
-          "n": 52
+          "n": 54
         },
         {
           "key": "New Jersey",
@@ -1220,10 +1470,6 @@
         {
           "key": "Virginia",
           "n": 3
-        },
-        {
-          "key": "Vermont",
-          "n": 2
         },
         {
           "key": "Texas",
@@ -1277,11 +1523,11 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 209
+          "n": 212
         },
         {
           "key": "mobile",
-          "n": 62
+          "n": 60
         },
         {
           "key": "tablet",
@@ -1291,11 +1537,11 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 193
+          "n": 192
         },
         {
           "key": "Safari",
-          "n": 71
+          "n": 73
         },
         {
           "key": "Edge",
@@ -1313,7 +1559,7 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 134
+          "n": 136
         },
         {
           "key": "Windows",
@@ -1321,11 +1567,11 @@
         },
         {
           "key": "iOS",
-          "n": 64
+          "n": 62
         },
         {
           "key": "Linux",
-          "n": 10
+          "n": 11
         },
         {
           "key": "Android",
@@ -1412,10 +1658,6 @@
           "n": 3
         },
         {
-          "key": "https://educatorsnotebook.com/",
-          "n": 2
-        },
-        {
           "key": "http://www.senseandsensation.com/",
           "n": 2
         },
@@ -1434,6 +1676,10 @@
         {
           "key": "https://exercisesfortherecoveryofchildhood.com/",
           "n": 1
+        },
+        {
+          "key": "https://educatorsnotebook.com/",
+          "n": 1
         }
       ],
       "internalLinks": [
@@ -1443,7 +1689,7 @@
         },
         {
           "key": "https://peternilsson.us/",
-          "n": 10
+          "n": 11
         },
         {
           "key": "https://peternilsson.us/consulting/about/",
@@ -1476,18 +1722,18 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-12T23:58:49.043Z",
-      "to": "2026-12-12T23:58:49.043Z",
+      "from": "2025-12-13T08:32:08.520Z",
+      "to": "2026-12-13T08:32:08.520Z",
       "available": false,
       "granularity": "day",
       "totals": {
-        "views": 777,
-        "clicks": 399,
+        "views": 780,
+        "clicks": 400,
         "links": 139,
-        "visitors": 511,
+        "visitors": 513,
         "contacts": 33,
         "contactVisitors": 23,
-        "days": 69,
+        "days": 71,
         "medianPagesPerVisit": 1,
         "medianDepth": 60,
         "medianSecs": 11
@@ -1837,16 +2083,26 @@
           "d": "2026-12-11",
           "views": 12,
           "visitors": 6
+        },
+        {
+          "d": "2026-12-12",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-13",
+          "views": 3,
+          "visitors": 2
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 455,
-          "visitors": 414,
+          "n": 458,
+          "visitors": 416,
           "depth": 47,
           "secs": 10,
-          "measured": 385
+          "measured": 387
         },
         {
           "key": "/consulting/",
@@ -1954,7 +2210,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 410
+          "n": 412
         },
         {
           "key": "/consulting/about/",
@@ -1980,7 +2236,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 334
+          "n": 336
         },
         {
           "key": "/consulting/about/",
@@ -2010,11 +2266,11 @@
         },
         {
           "key": "internal",
-          "n": 249
+          "n": 250
         },
         {
           "key": "direct",
-          "n": 237
+          "n": 239
         },
         {
           "key": "social",
@@ -2032,7 +2288,7 @@
         },
         {
           "key": "peternilsson.us",
-          "n": 249
+          "n": 250
         },
         {
           "key": "duckduckgo.com",
@@ -2067,7 +2323,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 696
+          "n": 698
         },
         {
           "key": "PL",
@@ -2231,7 +2487,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 696
+          "n": 698
         },
         {
           "key": "PL",
@@ -2316,12 +2572,16 @@
         {
           "key": "IT",
           "n": 1
+        },
+        {
+          "key": "LT",
+          "n": 1
         }
       ],
       "states": [
         {
           "key": "New York",
-          "n": 115
+          "n": 117
         },
         {
           "key": "Hawaii",
@@ -2475,7 +2735,7 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 543
+          "n": 546
         },
         {
           "key": "mobile",
@@ -2489,11 +2749,11 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 501
+          "n": 502
         },
         {
           "key": "Safari",
-          "n": 235
+          "n": 237
         },
         {
           "key": "Firefox",
@@ -2515,7 +2775,7 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 359
+          "n": 361
         },
         {
           "key": "iOS",
@@ -2531,7 +2791,7 @@
         },
         {
           "key": "Linux",
-          "n": 15
+          "n": 16
         },
         {
           "key": "Other",
@@ -2677,7 +2937,7 @@
         },
         {
           "key": "https://peternilsson.us/",
-          "n": 16
+          "n": 17
         },
         {
           "key": "https://peternilsson.us/#work",
@@ -2695,17 +2955,17 @@
       "label": "All time",
       "short": "All",
       "from": "2026-10-04T07:39:33.300Z",
-      "to": "2026-12-12T23:58:49.043Z",
+      "to": "2026-12-13T08:32:08.520Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 777,
-        "clicks": 399,
+        "views": 780,
+        "clicks": 400,
         "links": 139,
-        "visitors": 511,
+        "visitors": 513,
         "contacts": 33,
         "contactVisitors": 23,
-        "days": 69,
+        "days": 71,
         "medianPagesPerVisit": 1,
         "medianDepth": 60,
         "medianSecs": 11
@@ -3055,16 +3315,26 @@
           "d": "2026-12-11",
           "views": 12,
           "visitors": 6
+        },
+        {
+          "d": "2026-12-12",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "d": "2026-12-13",
+          "views": 3,
+          "visitors": 2
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 455,
-          "visitors": 414,
+          "n": 458,
+          "visitors": 416,
           "depth": 47,
           "secs": 10,
-          "measured": 385
+          "measured": 387
         },
         {
           "key": "/consulting/",
@@ -3172,7 +3442,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 410
+          "n": 412
         },
         {
           "key": "/consulting/about/",
@@ -3198,7 +3468,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 334
+          "n": 336
         },
         {
           "key": "/consulting/about/",
@@ -3228,11 +3498,11 @@
         },
         {
           "key": "internal",
-          "n": 249
+          "n": 250
         },
         {
           "key": "direct",
-          "n": 237
+          "n": 239
         },
         {
           "key": "social",
@@ -3250,7 +3520,7 @@
         },
         {
           "key": "peternilsson.us",
-          "n": 249
+          "n": 250
         },
         {
           "key": "duckduckgo.com",
@@ -3285,7 +3555,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 696
+          "n": 698
         },
         {
           "key": "PL",
@@ -3449,7 +3719,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 696
+          "n": 698
         },
         {
           "key": "PL",
@@ -3534,12 +3804,16 @@
         {
           "key": "IT",
           "n": 1
+        },
+        {
+          "key": "LT",
+          "n": 1
         }
       ],
       "states": [
         {
           "key": "New York",
-          "n": 115
+          "n": 117
         },
         {
           "key": "Hawaii",
@@ -3693,7 +3967,7 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 543
+          "n": 546
         },
         {
           "key": "mobile",
@@ -3707,11 +3981,11 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 501
+          "n": 502
         },
         {
           "key": "Safari",
-          "n": 235
+          "n": 237
         },
         {
           "key": "Firefox",
@@ -3733,7 +4007,7 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 359
+          "n": 361
         },
         {
           "key": "iOS",
@@ -3749,7 +4023,7 @@
         },
         {
           "key": "Linux",
-          "n": 15
+          "n": 16
         },
         {
           "key": "Other",
@@ -3895,7 +4169,7 @@
         },
         {
           "key": "https://peternilsson.us/",
-          "n": 16
+          "n": 17
         },
         {
           "key": "https://peternilsson.us/#work",
