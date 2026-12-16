@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T03:40:03.290Z",
+  "generated": "2026-12-16T09:11:00.694Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -10,60 +10,30 @@
   ],
   "span": {
     "first": "2026-10-04T07:39:33.300Z",
-    "days": 73
+    "days": 74
   },
   "ranges": {
     "24h": {
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-15T03:40:03.290Z",
-      "to": "2026-12-16T03:40:03.290Z",
+      "from": "2026-12-15T09:11:00.694Z",
+      "to": "2026-12-16T09:11:00.694Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 10,
-        "clicks": 6,
+        "views": 7,
+        "clicks": 5,
         "links": 3,
-        "visitors": 9,
+        "visitors": 7,
         "contacts": 2,
         "contactVisitors": 2,
         "days": 2,
         "medianPagesPerVisit": 1,
-        "medianDepth": 41,
-        "medianSecs": 6
+        "medianDepth": 35,
+        "medianSecs": 12
       },
       "series": [
-        {
-          "t": "2026-12-15T04:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "t": "2026-12-15T05:00:00.000Z",
-          "views": 2,
-          "visitors": 1
-        },
-        {
-          "t": "2026-12-15T06:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T07:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T08:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-15T09:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-12-15T10:00:00.000Z",
           "views": 0,
@@ -153,6 +123,36 @@
           "t": "2026-12-16T03:00:00.000Z",
           "views": 0,
           "visitors": 0
+        },
+        {
+          "t": "2026-12-16T04:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T05:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T06:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T07:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T08:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-16T09:00:00.000Z",
+          "views": 0,
+          "visitors": 0
         }
       ],
       "pages": [
@@ -163,129 +163,60 @@
           "depth": 35,
           "secs": 12,
           "measured": 6
-        },
-        {
-          "key": "/consulting/writing/",
-          "n": 1,
-          "visitors": 1,
-          "depth": 14,
-          "secs": 6,
-          "measured": 1
-        },
-        {
-          "key": "/consulting/about/",
-          "n": 1,
-          "visitors": 1,
-          "depth": 80,
-          "secs": 14,
-          "measured": 1
-        },
-        {
-          "key": "/consulting/schools/",
-          "n": 1,
-          "visitors": 1,
-          "depth": 41,
-          "secs": 5,
-          "measured": 1
         }
       ],
-      "journeys": [
-        {
-          "key": "/consulting/about/ → /consulting/schools/",
-          "n": 1
-        }
-      ],
+      "journeys": [],
       "entries": [
         {
           "key": "/",
           "n": 7
-        },
-        {
-          "key": "/consulting/writing/",
-          "n": 1
-        },
-        {
-          "key": "/consulting/about/",
-          "n": 1
         }
       ],
       "exits": [
         {
           "key": "/",
           "n": 7
-        },
-        {
-          "key": "/consulting/writing/",
-          "n": 1
-        },
-        {
-          "key": "/consulting/schools/",
-          "n": 1
         }
       ],
       "sources": [
-        {
-          "key": "search",
-          "n": 4
-        },
         {
           "key": "direct",
           "n": 4
         },
         {
-          "key": "internal",
-          "n": 2
+          "key": "search",
+          "n": 3
         }
       ],
       "referrers": [
         {
           "key": "google.com",
-          "n": 4
-        },
-        {
-          "key": "peternilsson.us",
-          "n": 2
+          "n": 3
         }
       ],
       "campaigns": [],
       "countries": [
         {
           "key": "US",
-          "n": 10
+          "n": 7
         }
       ],
       "cities": [
         {
           "key": "Philadelphia, Pennsylvania",
           "n": 7
-        },
-        {
-          "key": "Portland, Oregon",
-          "n": 2
-        },
-        {
-          "key": "Atlanta, Georgia",
-          "n": 1
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 10
+          "n": 7
         }
       ],
       "states": [
         {
           "key": "Pennsylvania",
           "n": 7
-        },
-        {
-          "key": "Oregon",
-          "n": 2
-        },
-        {
-          "key": "Georgia",
-          "n": 1
         }
       ],
       "devices": [
@@ -295,17 +226,17 @@
         },
         {
           "key": "mobile",
-          "n": 4
+          "n": 1
         }
       ],
       "browsers": [
         {
-          "key": "Safari",
-          "n": 6
-        },
-        {
           "key": "Chrome",
           "n": 4
+        },
+        {
+          "key": "Safari",
+          "n": 3
         }
       ],
       "systems": [
@@ -315,7 +246,7 @@
         },
         {
           "key": "iOS",
-          "n": 4
+          "n": 1
         }
       ],
       "contactsBySource": [
@@ -350,12 +281,7 @@
           "n": 1
         }
       ],
-      "internalLinks": [
-        {
-          "key": "https://peternilsson.us/consulting/schools/",
-          "n": 1
-        }
-      ],
+      "internalLinks": [],
       "dataCenter": {
         "views": 0,
         "visits": 0,
@@ -366,15 +292,15 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-09T03:40:03.290Z",
-      "to": "2026-12-16T03:40:03.290Z",
+      "from": "2026-12-09T09:11:00.694Z",
+      "to": "2026-12-16T09:11:00.694Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 67,
+        "views": 66,
         "clicks": 49,
         "links": 22,
-        "visitors": 44,
+        "visitors": 43,
         "contacts": 6,
         "contactVisitors": 4,
         "days": 8,
@@ -385,8 +311,8 @@
       "series": [
         {
           "d": "2026-12-09",
-          "views": 15,
-          "visitors": 8
+          "views": 14,
+          "visitors": 7
         },
         {
           "d": "2026-12-10",
@@ -427,8 +353,8 @@
       "pages": [
         {
           "key": "/",
-          "n": 43,
-          "visitors": 39,
+          "n": 42,
+          "visitors": 38,
           "depth": 40,
           "secs": 8,
           "measured": 38
@@ -515,7 +441,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 39
+          "n": 38
         },
         {
           "key": "/consulting/about/",
@@ -533,7 +459,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 29
+          "n": 28
         },
         {
           "key": "/consulting/writing/",
@@ -567,7 +493,7 @@
         },
         {
           "key": "direct",
-          "n": 19
+          "n": 18
         }
       ],
       "referrers": [
@@ -592,7 +518,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 62
+          "n": 61
         },
         {
           "key": "JO",
@@ -665,10 +591,6 @@
           "n": 2
         },
         {
-          "key": "Boardman, Oregon",
-          "n": 1
-        },
-        {
           "key": "Arlington, Massachusetts",
           "n": 1
         },
@@ -691,12 +613,16 @@
         {
           "key": "Vilnius, Vilnius",
           "n": 1
+        },
+        {
+          "key": "Singapore",
+          "n": 1
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 62
+          "n": 61
         },
         {
           "key": "JO",
@@ -737,10 +663,6 @@
           "n": 4
         },
         {
-          "key": "Oregon",
-          "n": 3
-        },
-        {
           "key": "Indiana",
           "n": 3
         },
@@ -765,6 +687,10 @@
           "n": 2
         },
         {
+          "key": "Oregon",
+          "n": 2
+        },
+        {
           "key": "Maryland",
           "n": 1
         },
@@ -780,7 +706,7 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 49
+          "n": 48
         },
         {
           "key": "mobile",
@@ -790,7 +716,7 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 43
+          "n": 42
         },
         {
           "key": "Safari",
@@ -816,7 +742,7 @@
         },
         {
           "key": "Linux",
-          "n": 4
+          "n": 3
         }
       ],
       "contactsBySource": [
@@ -927,15 +853,15 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-16T03:40:03.290Z",
-      "to": "2026-12-16T03:40:03.290Z",
+      "from": "2026-11-16T09:11:00.694Z",
+      "to": "2026-12-16T09:11:00.694Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 274,
+        "views": 273,
         "clicks": 130,
         "links": 47,
-        "visitors": 193,
+        "visitors": 192,
         "contacts": 17,
         "contactVisitors": 11,
         "days": 31,
@@ -946,8 +872,8 @@
       "series": [
         {
           "d": "2026-11-16",
-          "views": 15,
-          "visitors": 10
+          "views": 14,
+          "visitors": 9
         },
         {
           "d": "2026-11-17",
@@ -1103,8 +1029,8 @@
       "pages": [
         {
           "key": "/",
-          "n": 166,
-          "visitors": 150,
+          "n": 165,
+          "visitors": 149,
           "depth": 41,
           "secs": 9,
           "measured": 141
@@ -1215,7 +1141,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 147
+          "n": 146
         },
         {
           "key": "/consulting/about/",
@@ -1241,7 +1167,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 123
+          "n": 122
         },
         {
           "key": "/consulting/",
@@ -1267,7 +1193,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 103
+          "n": 102
         },
         {
           "key": "search",
@@ -1312,7 +1238,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 230
+          "n": 229
         },
         {
           "key": "PL",
@@ -1456,7 +1382,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 230
+          "n": 229
         },
         {
           "key": "PL",
@@ -1522,7 +1448,7 @@
         },
         {
           "key": "New York",
-          "n": 52
+          "n": 51
         },
         {
           "key": "Pennsylvania",
@@ -1624,7 +1550,7 @@
         },
         {
           "key": "mobile",
-          "n": 64
+          "n": 63
         },
         {
           "key": "tablet",
@@ -1638,7 +1564,7 @@
         },
         {
           "key": "Safari",
-          "n": 82
+          "n": 81
         },
         {
           "key": "Edge",
@@ -1660,7 +1586,7 @@
         },
         {
           "key": "iOS",
-          "n": 67
+          "n": 66
         },
         {
           "key": "Windows",
@@ -1815,8 +1741,8 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-16T03:40:03.290Z",
-      "to": "2026-12-16T03:40:03.290Z",
+      "from": "2025-12-16T09:11:00.694Z",
+      "to": "2026-12-16T09:11:00.694Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -3063,7 +2989,7 @@
       "label": "All time",
       "short": "All",
       "from": "2026-10-04T07:39:33.300Z",
-      "to": "2026-12-16T03:40:03.290Z",
+      "to": "2026-12-16T09:11:00.694Z",
       "available": true,
       "granularity": "day",
       "totals": {
