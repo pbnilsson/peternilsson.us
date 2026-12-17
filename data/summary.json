@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T15:00:52.861Z",
+  "generated": "2026-12-17T23:35:12.842Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -17,63 +17,23 @@
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-16T15:00:52.861Z",
-      "to": "2026-12-17T15:00:52.861Z",
+      "from": "2026-12-16T23:35:12.842Z",
+      "to": "2026-12-17T23:35:12.842Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 6,
-        "clicks": 4,
+        "views": 7,
+        "clicks": 3,
         "links": 0,
-        "visitors": 4,
-        "contacts": 0,
-        "contactVisitors": 0,
-        "days": 2,
+        "visitors": 5,
+        "contacts": 1,
+        "contactVisitors": 1,
+        "days": 1,
         "medianPagesPerVisit": 1,
-        "medianDepth": 44,
-        "medianSecs": 12
+        "medianDepth": 96,
+        "medianSecs": 8
       },
       "series": [
-        {
-          "t": "2026-12-16T16:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T17:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T18:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T19:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T20:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T21:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T22:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-16T23:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-12-17T00:00:00.000Z",
           "views": 0,
@@ -153,40 +113,64 @@
           "t": "2026-12-17T15:00:00.000Z",
           "views": 0,
           "visitors": 0
+        },
+        {
+          "t": "2026-12-17T16:00:00.000Z",
+          "views": 2,
+          "visitors": 1
+        },
+        {
+          "t": "2026-12-17T17:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-17T18:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-17T19:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-17T20:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-17T21:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-17T22:00:00.000Z",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "t": "2026-12-17T23:00:00.000Z",
+          "views": 3,
+          "visitors": 2
         }
       ],
       "pages": [
         {
-          "key": "/",
-          "n": 2,
-          "visitors": 2,
-          "depth": 67,
-          "secs": 14,
+          "key": "/consulting/",
+          "n": 3,
+          "visitors": 3,
+          "depth": 100,
+          "secs": 18,
           "measured": 2
         },
         {
-          "key": "/consulting/",
-          "n": 1,
-          "visitors": 1,
-          "depth": 44,
-          "secs": 4,
-          "measured": 1
-        },
-        {
-          "key": "/consulting/about/",
-          "n": 1,
-          "visitors": 1,
-          "depth": 44,
-          "secs": 587,
-          "measured": 1
-        },
-        {
-          "key": "/consulting/schools/",
-          "n": 1,
-          "visitors": 1,
-          "depth": 95,
-          "secs": 13,
-          "measured": 1
+          "key": "/",
+          "n": 2,
+          "visitors": 2,
+          "depth": 60,
+          "secs": 7,
+          "measured": 2
         },
         {
           "key": "/consulting/writing/",
@@ -195,11 +179,23 @@
           "depth": 33,
           "secs": 3,
           "measured": 1
+        },
+        {
+          "key": "/consulting/about/",
+          "n": 1,
+          "visitors": 1,
+          "depth": 91,
+          "secs": 116,
+          "measured": 1
         }
       ],
       "journeys": [
         {
-          "key": "/ → /consulting/ → /consulting/about/",
+          "key": "/ → /consulting/",
+          "n": 1
+        },
+        {
+          "key": "/consulting/ → /consulting/about/",
           "n": 1
         }
       ],
@@ -209,8 +205,8 @@
           "n": 2
         },
         {
-          "key": "/consulting/schools/",
-          "n": 1
+          "key": "/consulting/",
+          "n": 2
         },
         {
           "key": "/consulting/writing/",
@@ -219,19 +215,19 @@
       ],
       "exits": [
         {
+          "key": "/consulting/",
+          "n": 2
+        },
+        {
+          "key": "/consulting/writing/",
+          "n": 1
+        },
+        {
           "key": "/",
           "n": 1
         },
         {
           "key": "/consulting/about/",
-          "n": 1
-        },
-        {
-          "key": "/consulting/schools/",
-          "n": 1
-        },
-        {
-          "key": "/consulting/writing/",
           "n": 1
         }
       ],
@@ -241,11 +237,11 @@
           "n": 3
         },
         {
-          "key": "search",
-          "n": 2
+          "key": "direct",
+          "n": 3
         },
         {
-          "key": "direct",
+          "key": "search",
           "n": 1
         }
       ],
@@ -256,51 +252,59 @@
         },
         {
           "key": "google.com",
-          "n": 2
+          "n": 1
         }
       ],
       "campaigns": [],
       "countries": [
         {
           "key": "US",
-          "n": 6
+          "n": 7
         }
       ],
       "cities": [
         {
-          "key": "Ashburn, Virginia",
-          "n": 3
-        },
-        {
           "key": "Cochituate, Massachusetts",
-          "n": 1
+          "n": 2
         },
         {
-          "key": "Conshohocken, Pennsylvania",
-          "n": 1
+          "key": "Portland, Maine",
+          "n": 2
         },
         {
           "key": "Greenfield, Massachusetts",
+          "n": 1
+        },
+        {
+          "key": "Philadelphia, Pennsylvania",
+          "n": 1
+        },
+        {
+          "key": "New York City, New York",
           "n": 1
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 6
+          "n": 7
         }
       ],
       "states": [
         {
-          "key": "Virginia",
+          "key": "Massachusetts",
           "n": 3
         },
         {
-          "key": "Massachusetts",
+          "key": "Maine",
           "n": 2
         },
         {
           "key": "Pennsylvania",
+          "n": 1
+        },
+        {
+          "key": "New York",
           "n": 1
         }
       ],
@@ -308,37 +312,56 @@
         {
           "key": "desktop",
           "n": 6
+        },
+        {
+          "key": "mobile",
+          "n": 1
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 5
+          "n": 4
         },
         {
-          "key": "Firefox",
-          "n": 1
+          "key": "Safari",
+          "n": 3
         }
       ],
       "systems": [
         {
           "key": "macOS",
-          "n": 3
+          "n": 5
+        },
+        {
+          "key": "iOS",
+          "n": 1
         },
         {
           "key": "Windows",
-          "n": 3
+          "n": 1
         }
       ],
-      "contactsBySource": [],
-      "contactsByPage": [],
-      "contactsByEntry": [],
+      "contactsBySource": [
+        {
+          "key": "direct",
+          "n": 1
+        }
+      ],
+      "contactsByPage": [
+        {
+          "key": "/consulting/",
+          "n": 1
+        }
+      ],
+      "contactsByEntry": [
+        {
+          "key": "/consulting/",
+          "n": 1
+        }
+      ],
       "links": [],
       "internalLinks": [
-        {
-          "key": "https://peternilsson.us/#work",
-          "n": 2
-        },
         {
           "key": "https://peternilsson.us/consulting/",
           "n": 1
@@ -358,28 +381,23 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-10T15:00:52.861Z",
-      "to": "2026-12-17T15:00:52.861Z",
+      "from": "2026-12-10T23:35:12.842Z",
+      "to": "2026-12-17T23:35:12.842Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 57,
-        "clicks": 37,
+        "views": 59,
+        "clicks": 38,
         "links": 14,
-        "visitors": 37,
-        "contacts": 3,
-        "contactVisitors": 3,
-        "days": 8,
+        "visitors": 39,
+        "contacts": 4,
+        "contactVisitors": 4,
+        "days": 7,
         "medianPagesPerVisit": 1,
-        "medianDepth": 46,
-        "medianSecs": 10
+        "medianDepth": 44,
+        "medianSecs": 9
       },
       "series": [
-        {
-          "d": "2026-12-10",
-          "views": 4,
-          "visitors": 2
-        },
         {
           "d": "2026-12-11",
           "views": 12,
@@ -412,8 +430,8 @@
         },
         {
           "d": "2026-12-17",
-          "views": 1,
-          "visitors": 1
+          "views": 7,
+          "visitors": 5
         }
       ],
       "pages": [
@@ -421,25 +439,25 @@
           "key": "/",
           "n": 34,
           "visitors": 30,
-          "depth": 40,
-          "secs": 9,
+          "depth": 37,
+          "secs": 8,
           "measured": 30
         },
         {
           "key": "/consulting/",
-          "n": 7,
-          "visitors": 7,
-          "depth": 89,
-          "secs": 11,
-          "measured": 6
+          "n": 9,
+          "visitors": 9,
+          "depth": 100,
+          "secs": 15,
+          "measured": 7
         },
         {
-          "key": "/consulting/schools/",
-          "n": 6,
-          "visitors": 6,
-          "depth": 68,
-          "secs": 9,
-          "measured": 6
+          "key": "/consulting/about/",
+          "n": 5,
+          "visitors": 5,
+          "depth": 80,
+          "secs": 26,
+          "measured": 5
         },
         {
           "key": "/consulting/writing/",
@@ -450,12 +468,12 @@
           "measured": 5
         },
         {
-          "key": "/consulting/about/",
-          "n": 4,
-          "visitors": 4,
-          "depth": 80,
-          "secs": 23,
-          "measured": 4
+          "key": "/consulting/schools/",
+          "n": 5,
+          "visitors": 5,
+          "depth": 41,
+          "secs": 5,
+          "measured": 5
         },
         {
           "key": "/consulting/speaking/",
@@ -468,12 +486,8 @@
       ],
       "journeys": [
         {
-          "key": "/ → /consulting/ → /consulting/schools/",
-          "n": 2
-        },
-        {
           "key": "/ → /consulting/",
-          "n": 2
+          "n": 3
         },
         {
           "key": "/ → /consulting/writing/",
@@ -492,7 +506,15 @@
           "n": 1
         },
         {
+          "key": "/ → /consulting/ → /consulting/schools/",
+          "n": 1
+        },
+        {
           "key": "/ → /consulting/ → /consulting/about/",
+          "n": 1
+        },
+        {
+          "key": "/consulting/ → /consulting/about/",
           "n": 1
         }
       ],
@@ -506,12 +528,12 @@
           "n": 3
         },
         {
-          "key": "/consulting/schools/",
-          "n": 2
+          "key": "/consulting/",
+          "n": 3
         },
         {
-          "key": "/consulting/",
-          "n": 1
+          "key": "/consulting/schools/",
+          "n": 2
         },
         {
           "key": "/consulting/writing/",
@@ -524,7 +546,7 @@
           "n": 23
         },
         {
-          "key": "/consulting/schools/",
+          "key": "/consulting/",
           "n": 5
         },
         {
@@ -532,25 +554,25 @@
           "n": 4
         },
         {
-          "key": "/consulting/",
-          "n": 3
+          "key": "/consulting/schools/",
+          "n": 4
         },
         {
           "key": "/consulting/about/",
-          "n": 2
+          "n": 3
         }
       ],
       "sources": [
+        {
+          "key": "direct",
+          "n": 21
+        },
         {
           "key": "internal",
           "n": 20
         },
         {
           "key": "search",
-          "n": 19
-        },
-        {
-          "key": "direct",
           "n": 18
         }
       ],
@@ -561,7 +583,7 @@
         },
         {
           "key": "google.com",
-          "n": 17
+          "n": 16
         },
         {
           "key": "search.yahoo.com",
@@ -576,7 +598,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 54
+          "n": 56
         },
         {
           "key": "LT",
@@ -594,11 +616,11 @@
       "cities": [
         {
           "key": "Philadelphia, Pennsylvania",
-          "n": 11
+          "n": 12
         },
         {
           "key": "New York City, New York",
-          "n": 5
+          "n": 6
         },
         {
           "key": "Mount Airy, North Carolina",
@@ -607,10 +629,6 @@
         {
           "key": "Ashburn, Virginia",
           "n": 4
-        },
-        {
-          "key": "Boston, Massachusetts",
-          "n": 3
         },
         {
           "key": "New Preston, Connecticut",
@@ -622,6 +640,10 @@
         },
         {
           "key": "Maple Glen, Pennsylvania",
+          "n": 3
+        },
+        {
+          "key": "Cochituate, Massachusetts",
           "n": 3
         },
         {
@@ -637,8 +659,8 @@
           "n": 2
         },
         {
-          "key": "Randolph, Massachusetts",
-          "n": 1
+          "key": "Portland, Maine",
+          "n": 2
         },
         {
           "key": "Rockville, Maryland",
@@ -676,7 +698,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 54
+          "n": 56
         },
         {
           "key": "LT",
@@ -694,15 +716,11 @@
       "states": [
         {
           "key": "Pennsylvania",
-          "n": 18
+          "n": 19
         },
         {
           "key": "New York",
-          "n": 7
-        },
-        {
-          "key": "Massachusetts",
-          "n": 6
+          "n": 8
         },
         {
           "key": "North Carolina",
@@ -710,6 +728,10 @@
         },
         {
           "key": "Virginia",
+          "n": 4
+        },
+        {
+          "key": "Massachusetts",
           "n": 4
         },
         {
@@ -733,6 +755,10 @@
           "n": 2
         },
         {
+          "key": "Maine",
+          "n": 2
+        },
+        {
           "key": "Maryland",
           "n": 1
         },
@@ -748,7 +774,7 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 41
+          "n": 43
         },
         {
           "key": "mobile",
@@ -762,7 +788,7 @@
         },
         {
           "key": "Safari",
-          "n": 24
+          "n": 26
         },
         {
           "key": "Edge",
@@ -776,7 +802,7 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 31
+          "n": 32
         },
         {
           "key": "iOS",
@@ -784,7 +810,7 @@
         },
         {
           "key": "Windows",
-          "n": 7
+          "n": 8
         },
         {
           "key": "Linux",
@@ -795,18 +821,30 @@
         {
           "key": "search",
           "n": 3
+        },
+        {
+          "key": "direct",
+          "n": 1
         }
       ],
       "contactsByPage": [
         {
           "key": "/",
           "n": 3
+        },
+        {
+          "key": "/consulting/",
+          "n": 1
         }
       ],
       "contactsByEntry": [
         {
           "key": "/",
           "n": 3
+        },
+        {
+          "key": "/consulting/",
+          "n": 1
         }
       ],
       "links": [
@@ -845,10 +883,6 @@
           "n": 5
         },
         {
-          "key": "https://peternilsson.us/consulting/schools/",
-          "n": 4
-        },
-        {
           "key": "https://peternilsson.us/",
           "n": 4
         },
@@ -857,15 +891,19 @@
           "n": 3
         },
         {
+          "key": "https://peternilsson.us/consulting/schools/",
+          "n": 3
+        },
+        {
           "key": "https://peternilsson.us/#work",
           "n": 2
         },
         {
-          "key": "https://peternilsson.us/consulting/speaking/",
-          "n": 1
+          "key": "https://peternilsson.us/consulting/about/",
+          "n": 2
         },
         {
-          "key": "https://peternilsson.us/consulting/about/",
+          "key": "https://peternilsson.us/consulting/speaking/",
           "n": 1
         }
       ],
@@ -879,27 +917,27 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-17T15:00:52.861Z",
-      "to": "2026-12-17T15:00:52.861Z",
+      "from": "2026-11-17T23:35:12.842Z",
+      "to": "2026-12-17T23:35:12.842Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 265,
-        "clicks": 128,
-        "links": 43,
-        "visitors": 184,
-        "contacts": 17,
-        "contactVisitors": 11,
+        "views": 255,
+        "clicks": 124,
+        "links": 40,
+        "visitors": 178,
+        "contacts": 18,
+        "contactVisitors": 12,
         "days": 31,
         "medianPagesPerVisit": 1,
-        "medianDepth": 46,
-        "medianSecs": 11
+        "medianDepth": 45,
+        "medianSecs": 10
       },
       "series": [
         {
           "d": "2026-11-17",
-          "views": 17,
-          "visitors": 13
+          "views": 1,
+          "visitors": 1
         },
         {
           "d": "2026-11-18",
@@ -1048,34 +1086,34 @@
         },
         {
           "d": "2026-12-17",
-          "views": 1,
-          "visitors": 1
+          "views": 7,
+          "visitors": 5
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 157,
-          "visitors": 142,
+          "n": 146,
+          "visitors": 135,
           "depth": 40,
-          "secs": 10,
-          "measured": 133
+          "secs": 9,
+          "measured": 122
         },
         {
           "key": "/consulting/",
           "n": 44,
           "visitors": 41,
-          "depth": 70,
+          "depth": 67,
           "secs": 13,
-          "measured": 40
+          "measured": 39
         },
         {
           "key": "/consulting/about/",
-          "n": 24,
-          "visitors": 22,
-          "depth": 79,
+          "n": 25,
+          "visitors": 23,
+          "depth": 80,
           "secs": 23,
-          "measured": 23
+          "measured": 24
         },
         {
           "key": "/consulting/writing/",
@@ -1105,7 +1143,7 @@
       "journeys": [
         {
           "key": "/ → /consulting/",
-          "n": 10
+          "n": 9
         },
         {
           "key": "/ → /consulting/ → /consulting/about/",
@@ -1167,11 +1205,11 @@
       "entries": [
         {
           "key": "/",
-          "n": 139
+          "n": 132
         },
         {
           "key": "/consulting/",
-          "n": 16
+          "n": 17
         },
         {
           "key": "/consulting/about/",
@@ -1193,15 +1231,15 @@
       "exits": [
         {
           "key": "/",
-          "n": 114
+          "n": 108
         },
         {
           "key": "/consulting/",
-          "n": 24
+          "n": 23
         },
         {
           "key": "/consulting/about/",
-          "n": 18
+          "n": 19
         },
         {
           "key": "/consulting/writing/",
@@ -1219,15 +1257,15 @@
       "sources": [
         {
           "key": "direct",
-          "n": 98
+          "n": 100
         },
         {
           "key": "search",
-          "n": 93
+          "n": 84
         },
         {
           "key": "internal",
-          "n": 73
+          "n": 70
         },
         {
           "key": "referral",
@@ -1237,11 +1275,11 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 87
+          "n": 78
         },
         {
           "key": "peternilsson.us",
-          "n": 73
+          "n": 70
         },
         {
           "key": "duckduckgo.com",
@@ -1264,7 +1302,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 221
+          "n": 211
         },
         {
           "key": "PL",
@@ -1325,12 +1363,12 @@
       ],
       "cities": [
         {
-          "key": "New York City, New York",
-          "n": 38
-        },
-        {
           "key": "Boston, Massachusetts",
           "n": 30
+        },
+        {
+          "key": "New York City, New York",
+          "n": 28
         },
         {
           "key": "Gdynia, Pomerania",
@@ -1338,7 +1376,7 @@
         },
         {
           "key": "Philadelphia, Pennsylvania",
-          "n": 11
+          "n": 12
         },
         {
           "key": "Kansas City, Missouri",
@@ -1361,12 +1399,12 @@
           "n": 6
         },
         {
-          "key": "Faisalabad, Punjab",
-          "n": 5
+          "key": "Cochituate, Massachusetts",
+          "n": 6
         },
         {
-          "key": "Jersey City, New Jersey",
-          "n": 4
+          "key": "Faisalabad, Punjab",
+          "n": 5
         },
         {
           "key": "Fort Wayne, Indiana",
@@ -1397,18 +1435,18 @@
           "n": 4
         },
         {
-          "key": "Cochituate, Massachusetts",
+          "key": "Mount Airy, North Carolina",
           "n": 4
         },
         {
-          "key": "Mount Airy, North Carolina",
-          "n": 4
+          "key": "Foxborough, Massachusetts",
+          "n": 3
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 221
+          "n": 211
         },
         {
           "key": "PL",
@@ -1470,23 +1508,19 @@
       "states": [
         {
           "key": "Massachusetts",
-          "n": 54
+          "n": 56
         },
         {
           "key": "New York",
-          "n": 45
+          "n": 35
         },
         {
           "key": "Pennsylvania",
-          "n": 20
+          "n": 21
         },
         {
           "key": "California",
           "n": 12
-        },
-        {
-          "key": "New Jersey",
-          "n": 10
         },
         {
           "key": "Missouri",
@@ -1509,6 +1543,10 @@
           "n": 6
         },
         {
+          "key": "New Jersey",
+          "n": 5
+        },
+        {
           "key": "North Carolina",
           "n": 5
         },
@@ -1523,6 +1561,10 @@
         {
           "key": "Maryland",
           "n": 4
+        },
+        {
+          "key": "Maine",
+          "n": 3
         },
         {
           "key": "Connecticut",
@@ -1557,10 +1599,6 @@
           "n": 1
         },
         {
-          "key": "Maine",
-          "n": 1
-        },
-        {
           "key": "Washington",
           "n": 1
         },
@@ -1572,11 +1610,11 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 198
+          "n": 193
         },
         {
           "key": "mobile",
-          "n": 59
+          "n": 54
         },
         {
           "key": "tablet",
@@ -1586,11 +1624,11 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 167
+          "n": 161
         },
         {
           "key": "Safari",
-          "n": 81
+          "n": 77
         },
         {
           "key": "Edge",
@@ -1608,7 +1646,7 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 123
+          "n": 118
         },
         {
           "key": "Windows",
@@ -1616,7 +1654,7 @@
         },
         {
           "key": "iOS",
-          "n": 61
+          "n": 56
         },
         {
           "key": "Linux",
@@ -1634,7 +1672,7 @@
       "contactsBySource": [
         {
           "key": "direct",
-          "n": 9
+          "n": 10
         },
         {
           "key": "search",
@@ -1647,12 +1685,12 @@
           "n": 10
         },
         {
-          "key": "/consulting/speaking/",
+          "key": "/consulting/",
           "n": 3
         },
         {
-          "key": "/consulting/",
-          "n": 2
+          "key": "/consulting/speaking/",
+          "n": 3
         },
         {
           "key": "/consulting/schools/",
@@ -1675,12 +1713,16 @@
         {
           "key": "/consulting/writing/",
           "n": 2
+        },
+        {
+          "key": "/consulting/",
+          "n": 1
         }
       ],
       "links": [
         {
           "key": "https://schooledthemusical.com/",
-          "n": 10
+          "n": 8
         },
         {
           "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
@@ -1688,7 +1730,7 @@
         },
         {
           "key": "https://educatorsnotebook.com/subscribe/",
-          "n": 6
+          "n": 5
         },
         {
           "key": "https://distantreading.org/",
@@ -1734,23 +1776,23 @@
       "internalLinks": [
         {
           "key": "https://peternilsson.us/consulting/",
-          "n": 26
+          "n": 25
         },
         {
           "key": "https://peternilsson.us/consulting/writing/",
           "n": 10
         },
         {
-          "key": "https://peternilsson.us/",
-          "n": 9
-        },
-        {
           "key": "https://peternilsson.us/consulting/about/",
-          "n": 8
+          "n": 9
         },
         {
           "key": "https://peternilsson.us/consulting/schools/",
           "n": 8
+        },
+        {
+          "key": "https://peternilsson.us/",
+          "n": 7
         },
         {
           "key": "https://peternilsson.us/consulting/speaking/",
@@ -1771,20 +1813,20 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-17T15:00:52.861Z",
-      "to": "2026-12-17T15:00:52.861Z",
+      "from": "2025-12-17T23:35:12.842Z",
+      "to": "2026-12-17T23:35:12.842Z",
       "available": false,
       "granularity": "day",
       "totals": {
-        "views": 818,
-        "clicks": 421,
+        "views": 824,
+        "clicks": 424,
         "links": 146,
-        "visitors": 540,
-        "contacts": 36,
-        "contactVisitors": 26,
+        "visitors": 544,
+        "contacts": 37,
+        "contactVisitors": 27,
         "days": 75,
         "medianPagesPerVisit": 1,
-        "medianDepth": 58,
+        "medianDepth": 59,
         "medianSecs": 11
       },
       "series": [
@@ -2160,34 +2202,34 @@
         },
         {
           "d": "2026-12-17",
-          "views": 1,
-          "visitors": 1
+          "views": 7,
+          "visitors": 5
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 479,
-          "visitors": 437,
+          "n": 481,
+          "visitors": 439,
           "depth": 47,
           "secs": 10,
-          "measured": 405
+          "measured": 407
         },
         {
           "key": "/consulting/",
-          "n": 122,
-          "visitors": 110,
+          "n": 125,
+          "visitors": 113,
           "depth": 79,
           "secs": 10,
-          "measured": 117
+          "measured": 119
         },
         {
           "key": "/consulting/about/",
-          "n": 83,
-          "visitors": 76,
+          "n": 84,
+          "visitors": 77,
           "depth": 77,
-          "secs": 15,
-          "measured": 78
+          "secs": 16,
+          "measured": 79
         },
         {
           "key": "/consulting/writing/",
@@ -2217,7 +2259,7 @@
       "journeys": [
         {
           "key": "/ → /consulting/",
-          "n": 23
+          "n": 24
         },
         {
           "key": "/ → /consulting/ → /consulting/about/",
@@ -2240,12 +2282,12 @@
           "n": 4
         },
         {
-          "key": "/consulting/ → /consulting/speaking/",
+          "key": "/consulting/ → /consulting/about/",
           "n": 3
         },
         {
-          "key": "/consulting/ → /consulting/about/",
-          "n": 2
+          "key": "/consulting/ → /consulting/speaking/",
+          "n": 3
         },
         {
           "key": "/ → /consulting/ → /consulting/speaking/",
@@ -2279,7 +2321,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 433
+          "n": 435
         },
         {
           "key": "/consulting/about/",
@@ -2287,7 +2329,7 @@
         },
         {
           "key": "/consulting/",
-          "n": 36
+          "n": 38
         },
         {
           "key": "/consulting/writing/",
@@ -2305,15 +2347,15 @@
       "exits": [
         {
           "key": "/",
-          "n": 354
+          "n": 355
         },
         {
           "key": "/consulting/about/",
-          "n": 58
+          "n": 59
         },
         {
           "key": "/consulting/",
-          "n": 52
+          "n": 54
         },
         {
           "key": "/consulting/writing/",
@@ -2331,15 +2373,15 @@
       "sources": [
         {
           "key": "search",
-          "n": 297
+          "n": 298
         },
         {
           "key": "internal",
-          "n": 261
+          "n": 263
         },
         {
           "key": "direct",
-          "n": 254
+          "n": 257
         },
         {
           "key": "social",
@@ -2353,11 +2395,11 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 273
+          "n": 274
         },
         {
           "key": "peternilsson.us",
-          "n": 261
+          "n": 263
         },
         {
           "key": "duckduckgo.com",
@@ -2392,7 +2434,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 734
+          "n": 740
         },
         {
           "key": "PL",
@@ -2474,7 +2516,7 @@
       "cities": [
         {
           "key": "New York City, New York",
-          "n": 96
+          "n": 97
         },
         {
           "key": "Honolulu, Hawaii",
@@ -2486,7 +2528,7 @@
         },
         {
           "key": "Philadelphia, Pennsylvania",
-          "n": 33
+          "n": 34
         },
         {
           "key": "Ashburn, Virginia",
@@ -2510,7 +2552,7 @@
         },
         {
           "key": "Portland, Maine",
-          "n": 15
+          "n": 17
         },
         {
           "key": "Waimanalo, Hawaii",
@@ -2525,16 +2567,16 @@
           "n": 11
         },
         {
+          "key": "Cochituate, Massachusetts",
+          "n": 11
+        },
+        {
           "key": "Denver, Colorado",
           "n": 11
         },
         {
           "key": "Wilmington, Delaware",
           "n": 10
-        },
-        {
-          "key": "Cochituate, Massachusetts",
-          "n": 9
         },
         {
           "key": "Council Bluffs, Iowa",
@@ -2556,7 +2598,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 734
+          "n": 740
         },
         {
           "key": "PL",
@@ -2650,15 +2692,15 @@
       "states": [
         {
           "key": "New York",
-          "n": 117
+          "n": 118
         },
         {
           "key": "Pennsylvania",
-          "n": 96
+          "n": 97
         },
         {
           "key": "Massachusetts",
-          "n": 90
+          "n": 92
         },
         {
           "key": "Hawaii",
@@ -2698,7 +2740,7 @@
         },
         {
           "key": "Maine",
-          "n": 15
+          "n": 17
         },
         {
           "key": "Rhode Island",
@@ -2804,11 +2846,11 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 569
+          "n": 574
         },
         {
           "key": "mobile",
-          "n": 233
+          "n": 234
         },
         {
           "key": "tablet",
@@ -2818,11 +2860,11 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 518
+          "n": 521
         },
         {
           "key": "Safari",
-          "n": 257
+          "n": 260
         },
         {
           "key": "Firefox",
@@ -2844,15 +2886,15 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 378
+          "n": 382
         },
         {
           "key": "iOS",
-          "n": 218
+          "n": 219
         },
         {
           "key": "Windows",
-          "n": 182
+          "n": 183
         },
         {
           "key": "Android",
@@ -2874,7 +2916,7 @@
         },
         {
           "key": "direct",
-          "n": 15
+          "n": 16
         },
         {
           "key": "internal",
@@ -2900,7 +2942,7 @@
         },
         {
           "key": "/consulting/",
-          "n": 4
+          "n": 5
         },
         {
           "key": "/consulting/schools/",
@@ -2921,12 +2963,12 @@
           "n": 4
         },
         {
-          "key": "/consulting/writing/",
+          "key": "/consulting/",
           "n": 2
         },
         {
-          "key": "/consulting/",
-          "n": 1
+          "key": "/consulting/writing/",
+          "n": 2
         }
       ],
       "links": [
@@ -2986,7 +3028,7 @@
       "internalLinks": [
         {
           "key": "https://peternilsson.us/consulting/",
-          "n": 80
+          "n": 81
         },
         {
           "key": "https://peternilsson.us/consulting/writing/",
@@ -2994,7 +3036,7 @@
         },
         {
           "key": "https://peternilsson.us/consulting/about/",
-          "n": 33
+          "n": 34
         },
         {
           "key": "https://peternilsson.us/consulting/schools/",
@@ -3024,19 +3066,19 @@
       "label": "All time",
       "short": "All",
       "from": "2026-10-04T07:39:33.300Z",
-      "to": "2026-12-17T15:00:52.861Z",
+      "to": "2026-12-17T23:35:12.842Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 818,
-        "clicks": 421,
+        "views": 824,
+        "clicks": 424,
         "links": 146,
-        "visitors": 540,
-        "contacts": 36,
-        "contactVisitors": 26,
+        "visitors": 544,
+        "contacts": 37,
+        "contactVisitors": 27,
         "days": 75,
         "medianPagesPerVisit": 1,
-        "medianDepth": 58,
+        "medianDepth": 59,
         "medianSecs": 11
       },
       "series": [
@@ -3412,34 +3454,34 @@
         },
         {
           "d": "2026-12-17",
-          "views": 1,
-          "visitors": 1
+          "views": 7,
+          "visitors": 5
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 479,
-          "visitors": 437,
+          "n": 481,
+          "visitors": 439,
           "depth": 47,
           "secs": 10,
-          "measured": 405
+          "measured": 407
         },
         {
           "key": "/consulting/",
-          "n": 122,
-          "visitors": 110,
+          "n": 125,
+          "visitors": 113,
           "depth": 79,
           "secs": 10,
-          "measured": 117
+          "measured": 119
         },
         {
           "key": "/consulting/about/",
-          "n": 83,
-          "visitors": 76,
+          "n": 84,
+          "visitors": 77,
           "depth": 77,
-          "secs": 15,
-          "measured": 78
+          "secs": 16,
+          "measured": 79
         },
         {
           "key": "/consulting/writing/",
@@ -3469,7 +3511,7 @@
       "journeys": [
         {
           "key": "/ → /consulting/",
-          "n": 23
+          "n": 24
         },
         {
           "key": "/ → /consulting/ → /consulting/about/",
@@ -3492,12 +3534,12 @@
           "n": 4
         },
         {
-          "key": "/consulting/ → /consulting/speaking/",
+          "key": "/consulting/ → /consulting/about/",
           "n": 3
         },
         {
-          "key": "/consulting/ → /consulting/about/",
-          "n": 2
+          "key": "/consulting/ → /consulting/speaking/",
+          "n": 3
         },
         {
           "key": "/ → /consulting/ → /consulting/speaking/",
@@ -3531,7 +3573,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 433
+          "n": 435
         },
         {
           "key": "/consulting/about/",
@@ -3539,7 +3581,7 @@
         },
         {
           "key": "/consulting/",
-          "n": 36
+          "n": 38
         },
         {
           "key": "/consulting/writing/",
@@ -3557,15 +3599,15 @@
       "exits": [
         {
           "key": "/",
-          "n": 354
+          "n": 355
         },
         {
           "key": "/consulting/about/",
-          "n": 58
+          "n": 59
         },
         {
           "key": "/consulting/",
-          "n": 52
+          "n": 54
         },
         {
           "key": "/consulting/writing/",
@@ -3583,15 +3625,15 @@
       "sources": [
         {
           "key": "search",
-          "n": 297
+          "n": 298
         },
         {
           "key": "internal",
-          "n": 261
+          "n": 263
         },
         {
           "key": "direct",
-          "n": 254
+          "n": 257
         },
         {
           "key": "social",
@@ -3605,11 +3647,11 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 273
+          "n": 274
         },
         {
           "key": "peternilsson.us",
-          "n": 261
+          "n": 263
         },
         {
           "key": "duckduckgo.com",
@@ -3644,7 +3686,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 734
+          "n": 740
         },
         {
           "key": "PL",
@@ -3726,7 +3768,7 @@
       "cities": [
         {
           "key": "New York City, New York",
-          "n": 96
+          "n": 97
         },
         {
           "key": "Honolulu, Hawaii",
@@ -3738,7 +3780,7 @@
         },
         {
           "key": "Philadelphia, Pennsylvania",
-          "n": 33
+          "n": 34
         },
         {
           "key": "Ashburn, Virginia",
@@ -3762,7 +3804,7 @@
         },
         {
           "key": "Portland, Maine",
-          "n": 15
+          "n": 17
         },
         {
           "key": "Waimanalo, Hawaii",
@@ -3777,16 +3819,16 @@
           "n": 11
         },
         {
+          "key": "Cochituate, Massachusetts",
+          "n": 11
+        },
+        {
           "key": "Denver, Colorado",
           "n": 11
         },
         {
           "key": "Wilmington, Delaware",
           "n": 10
-        },
-        {
-          "key": "Cochituate, Massachusetts",
-          "n": 9
         },
         {
           "key": "Council Bluffs, Iowa",
@@ -3808,7 +3850,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 734
+          "n": 740
         },
         {
           "key": "PL",
@@ -3902,15 +3944,15 @@
       "states": [
         {
           "key": "New York",
-          "n": 117
+          "n": 118
         },
         {
           "key": "Pennsylvania",
-          "n": 96
+          "n": 97
         },
         {
           "key": "Massachusetts",
-          "n": 90
+          "n": 92
         },
         {
           "key": "Hawaii",
@@ -3950,7 +3992,7 @@
         },
         {
           "key": "Maine",
-          "n": 15
+          "n": 17
         },
         {
           "key": "Rhode Island",
@@ -4056,11 +4098,11 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 569
+          "n": 574
         },
         {
           "key": "mobile",
-          "n": 233
+          "n": 234
         },
         {
           "key": "tablet",
@@ -4070,11 +4112,11 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 518
+          "n": 521
         },
         {
           "key": "Safari",
-          "n": 257
+          "n": 260
         },
         {
           "key": "Firefox",
@@ -4096,15 +4138,15 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 378
+          "n": 382
         },
         {
           "key": "iOS",
-          "n": 218
+          "n": 219
         },
         {
           "key": "Windows",
-          "n": 182
+          "n": 183
         },
         {
           "key": "Android",
@@ -4126,7 +4168,7 @@
         },
         {
           "key": "direct",
-          "n": 15
+          "n": 16
         },
         {
           "key": "internal",
@@ -4152,7 +4194,7 @@
         },
         {
           "key": "/consulting/",
-          "n": 4
+          "n": 5
         },
         {
           "key": "/consulting/schools/",
@@ -4173,12 +4215,12 @@
           "n": 4
         },
         {
-          "key": "/consulting/writing/",
+          "key": "/consulting/",
           "n": 2
         },
         {
-          "key": "/consulting/",
-          "n": 1
+          "key": "/consulting/writing/",
+          "n": 2
         }
       ],
       "links": [
@@ -4238,7 +4280,7 @@
       "internalLinks": [
         {
           "key": "https://peternilsson.us/consulting/",
-          "n": 80
+          "n": 81
         },
         {
           "key": "https://peternilsson.us/consulting/writing/",
@@ -4246,7 +4288,7 @@
         },
         {
           "key": "https://peternilsson.us/consulting/about/",
-          "n": 33
+          "n": 34
         },
         {
           "key": "https://peternilsson.us/consulting/schools/",
