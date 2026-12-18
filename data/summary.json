@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T23:35:12.842Z",
+  "generated": "2026-12-18T14:57:55.434Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -10,105 +10,30 @@
   ],
   "span": {
     "first": "2026-10-04T07:39:33.300Z",
-    "days": 75
+    "days": 76
   },
   "ranges": {
     "24h": {
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-16T23:35:12.842Z",
-      "to": "2026-12-17T23:35:12.842Z",
+      "from": "2026-12-17T14:57:55.434Z",
+      "to": "2026-12-18T14:57:55.434Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 7,
-        "clicks": 3,
-        "links": 0,
-        "visitors": 5,
+        "views": 12,
+        "clicks": 5,
+        "links": 2,
+        "visitors": 10,
         "contacts": 1,
         "contactVisitors": 1,
-        "days": 1,
+        "days": 2,
         "medianPagesPerVisit": 1,
-        "medianDepth": 96,
+        "medianDepth": 40,
         "medianSecs": 8
       },
       "series": [
-        {
-          "t": "2026-12-17T00:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T01:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T02:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T03:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T04:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T05:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T06:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T07:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T08:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T09:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T10:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T11:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T12:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T13:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-17T14:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
         {
           "t": "2026-12-17T15:00:00.000Z",
           "views": 0,
@@ -153,32 +78,99 @@
           "t": "2026-12-17T23:00:00.000Z",
           "views": 3,
           "visitors": 2
+        },
+        {
+          "t": "2026-12-18T00:00:00.000Z",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "t": "2026-12-18T01:00:00.000Z",
+          "views": 2,
+          "visitors": 2
+        },
+        {
+          "t": "2026-12-18T02:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-18T03:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-18T04:00:00.000Z",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "t": "2026-12-18T05:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-18T06:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-18T07:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-18T08:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-18T09:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-18T10:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-18T11:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-18T12:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-18T13:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-18T14:00:00.000Z",
+          "views": 2,
+          "visitors": 2
         }
       ],
       "pages": [
         {
-          "key": "/consulting/",
-          "n": 3,
-          "visitors": 3,
-          "depth": 100,
-          "secs": 18,
-          "measured": 2
-        },
-        {
           "key": "/",
-          "n": 2,
-          "visitors": 2,
-          "depth": 60,
+          "n": 7,
+          "visitors": 7,
+          "depth": 35,
           "secs": 7,
-          "measured": 2
+          "measured": 6
         },
         {
-          "key": "/consulting/writing/",
-          "n": 1,
-          "visitors": 1,
-          "depth": 33,
-          "secs": 3,
-          "measured": 1
+          "key": "/consulting/",
+          "n": 4,
+          "visitors": 4,
+          "depth": 100,
+          "secs": 8,
+          "measured": 3
         },
         {
           "key": "/consulting/about/",
@@ -202,29 +194,21 @@
       "entries": [
         {
           "key": "/",
-          "n": 2
+          "n": 7
         },
         {
           "key": "/consulting/",
-          "n": 2
-        },
-        {
-          "key": "/consulting/writing/",
-          "n": 1
+          "n": 3
         }
       ],
       "exits": [
         {
-          "key": "/consulting/",
-          "n": 2
-        },
-        {
-          "key": "/consulting/writing/",
-          "n": 1
-        },
-        {
           "key": "/",
-          "n": 1
+          "n": 6
+        },
+        {
+          "key": "/consulting/",
+          "n": 3
         },
         {
           "key": "/consulting/about/",
@@ -233,25 +217,29 @@
       ],
       "sources": [
         {
-          "key": "internal",
-          "n": 3
+          "key": "search",
+          "n": 5
         },
         {
           "key": "direct",
-          "n": 3
+          "n": 5
         },
         {
-          "key": "search",
-          "n": 1
+          "key": "internal",
+          "n": 2
         }
       ],
       "referrers": [
         {
-          "key": "peternilsson.us",
-          "n": 3
+          "key": "google.com",
+          "n": 4
         },
         {
-          "key": "google.com",
+          "key": "peternilsson.us",
+          "n": 2
+        },
+        {
+          "key": "duckduckgo.com",
           "n": 1
         }
       ],
@@ -259,10 +247,18 @@
       "countries": [
         {
           "key": "US",
-          "n": 7
+          "n": 11
+        },
+        {
+          "key": "ES",
+          "n": 1
         }
       ],
       "cities": [
+        {
+          "key": "Philadelphia, Pennsylvania",
+          "n": 3
+        },
         {
           "key": "Cochituate, Massachusetts",
           "n": 2
@@ -272,22 +268,34 @@
           "n": 2
         },
         {
-          "key": "Greenfield, Massachusetts",
-          "n": 1
-        },
-        {
-          "key": "Philadelphia, Pennsylvania",
-          "n": 1
-        },
-        {
           "key": "New York City, New York",
+          "n": 1
+        },
+        {
+          "key": "Boston, Massachusetts",
+          "n": 1
+        },
+        {
+          "key": "Ashburn, Virginia",
+          "n": 1
+        },
+        {
+          "key": "El Paso, Texas",
+          "n": 1
+        },
+        {
+          "key": "Murcia, Murcia",
           "n": 1
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 7
+          "n": 11
+        },
+        {
+          "key": "ES",
+          "n": 1
         }
       ],
       "states": [
@@ -296,49 +304,61 @@
           "n": 3
         },
         {
+          "key": "Pennsylvania",
+          "n": 3
+        },
+        {
           "key": "Maine",
           "n": 2
         },
         {
-          "key": "Pennsylvania",
+          "key": "New York",
           "n": 1
         },
         {
-          "key": "New York",
+          "key": "Virginia",
+          "n": 1
+        },
+        {
+          "key": "Texas",
           "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 6
+          "n": 8
         },
         {
           "key": "mobile",
-          "n": 1
+          "n": 4
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 4
+          "n": 7
         },
         {
           "key": "Safari",
-          "n": 3
+          "n": 5
         }
       ],
       "systems": [
         {
           "key": "macOS",
-          "n": 5
+          "n": 6
         },
         {
           "key": "iOS",
-          "n": 1
+          "n": 4
         },
         {
           "key": "Windows",
+          "n": 1
+        },
+        {
+          "key": "Linux",
           "n": 1
         }
       ],
@@ -360,7 +380,16 @@
           "n": 1
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
+          "n": 1
+        },
+        {
+          "key": "http://www.athenalab.io/",
+          "n": 1
+        }
+      ],
       "internalLinks": [
         {
           "key": "https://peternilsson.us/consulting/",
@@ -381,27 +410,27 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-10T23:35:12.842Z",
-      "to": "2026-12-17T23:35:12.842Z",
+      "from": "2026-12-11T14:57:55.434Z",
+      "to": "2026-12-18T14:57:55.434Z",
       "available": true,
       "granularity": "day",
       "totals": {
         "views": 59,
-        "clicks": 38,
+        "clicks": 35,
         "links": 14,
-        "visitors": 39,
+        "visitors": 42,
         "contacts": 4,
         "contactVisitors": 4,
-        "days": 7,
+        "days": 8,
         "medianPagesPerVisit": 1,
-        "medianDepth": 44,
+        "medianDepth": 41,
         "medianSecs": 9
       },
       "series": [
         {
           "d": "2026-12-11",
-          "views": 12,
-          "visitors": 6
+          "views": 6,
+          "visitors": 3
         },
         {
           "d": "2026-12-12",
@@ -432,32 +461,29 @@
           "d": "2026-12-17",
           "views": 7,
           "visitors": 5
+        },
+        {
+          "d": "2026-12-18",
+          "views": 6,
+          "visitors": 6
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 34,
-          "visitors": 30,
-          "depth": 37,
+          "n": 36,
+          "visitors": 33,
+          "depth": 35,
           "secs": 8,
-          "measured": 30
+          "measured": 31
         },
         {
           "key": "/consulting/",
-          "n": 9,
-          "visitors": 9,
-          "depth": 100,
-          "secs": 15,
-          "measured": 7
-        },
-        {
-          "key": "/consulting/about/",
-          "n": 5,
-          "visitors": 5,
-          "depth": 80,
-          "secs": 26,
-          "measured": 5
+          "n": 8,
+          "visitors": 8,
+          "depth": 97,
+          "secs": 18,
+          "measured": 6
         },
         {
           "key": "/consulting/writing/",
@@ -476,6 +502,14 @@
           "measured": 5
         },
         {
+          "key": "/consulting/about/",
+          "n": 4,
+          "visitors": 4,
+          "depth": 86,
+          "secs": 71,
+          "measured": 4
+        },
+        {
           "key": "/consulting/speaking/",
           "n": 1,
           "visitors": 1,
@@ -485,10 +519,6 @@
         }
       ],
       "journeys": [
-        {
-          "key": "/ → /consulting/",
-          "n": 3
-        },
         {
           "key": "/ → /consulting/writing/",
           "n": 1
@@ -514,6 +544,10 @@
           "n": 1
         },
         {
+          "key": "/ → /consulting/",
+          "n": 1
+        },
+        {
           "key": "/consulting/ → /consulting/about/",
           "n": 1
         }
@@ -521,15 +555,15 @@
       "entries": [
         {
           "key": "/",
-          "n": 30
-        },
-        {
-          "key": "/consulting/about/",
-          "n": 3
+          "n": 33
         },
         {
           "key": "/consulting/",
-          "n": 3
+          "n": 4
+        },
+        {
+          "key": "/consulting/about/",
+          "n": 2
         },
         {
           "key": "/consulting/schools/",
@@ -543,14 +577,14 @@
       "exits": [
         {
           "key": "/",
-          "n": 23
-        },
-        {
-          "key": "/consulting/",
-          "n": 5
+          "n": 28
         },
         {
           "key": "/consulting/writing/",
+          "n": 4
+        },
+        {
+          "key": "/consulting/",
           "n": 4
         },
         {
@@ -559,27 +593,27 @@
         },
         {
           "key": "/consulting/about/",
-          "n": 3
+          "n": 2
         }
       ],
       "sources": [
         {
           "key": "direct",
-          "n": 21
-        },
-        {
-          "key": "internal",
-          "n": 20
+          "n": 23
         },
         {
           "key": "search",
-          "n": 18
+          "n": 19
+        },
+        {
+          "key": "internal",
+          "n": 17
         }
       ],
       "referrers": [
         {
           "key": "peternilsson.us",
-          "n": 20
+          "n": 17
         },
         {
           "key": "google.com",
@@ -592,13 +626,17 @@
         {
           "key": "bing.com",
           "n": 1
+        },
+        {
+          "key": "duckduckgo.com",
+          "n": 1
         }
       ],
       "campaigns": [],
       "countries": [
         {
           "key": "US",
-          "n": 56
+          "n": 55
         },
         {
           "key": "LT",
@@ -611,23 +649,23 @@
         {
           "key": "CA",
           "n": 1
+        },
+        {
+          "key": "ES",
+          "n": 1
         }
       ],
       "cities": [
         {
           "key": "Philadelphia, Pennsylvania",
-          "n": 12
-        },
-        {
-          "key": "New York City, New York",
-          "n": 6
-        },
-        {
-          "key": "Mount Airy, North Carolina",
-          "n": 4
+          "n": 14
         },
         {
           "key": "Ashburn, Virginia",
+          "n": 5
+        },
+        {
+          "key": "Mount Airy, North Carolina",
           "n": 4
         },
         {
@@ -663,10 +701,6 @@
           "n": 2
         },
         {
-          "key": "Rockville, Maryland",
-          "n": 1
-        },
-        {
           "key": "Kansas City, Missouri",
           "n": 1
         },
@@ -693,12 +727,20 @@
         {
           "key": "Norristown, Pennsylvania",
           "n": 1
+        },
+        {
+          "key": "San Jose, California",
+          "n": 1
+        },
+        {
+          "key": "Burnaby, British Columbia",
+          "n": 1
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 56
+          "n": 55
         },
         {
           "key": "LT",
@@ -711,31 +753,35 @@
         {
           "key": "CA",
           "n": 1
+        },
+        {
+          "key": "ES",
+          "n": 1
         }
       ],
       "states": [
         {
           "key": "Pennsylvania",
-          "n": 19
+          "n": 21
         },
         {
-          "key": "New York",
-          "n": 8
+          "key": "Virginia",
+          "n": 5
+        },
+        {
+          "key": "Massachusetts",
+          "n": 5
         },
         {
           "key": "North Carolina",
           "n": 4
         },
         {
-          "key": "Virginia",
-          "n": 4
-        },
-        {
-          "key": "Massachusetts",
-          "n": 4
-        },
-        {
           "key": "Connecticut",
+          "n": 3
+        },
+        {
+          "key": "New York",
           "n": 3
         },
         {
@@ -759,36 +805,36 @@
           "n": 2
         },
         {
-          "key": "Maryland",
-          "n": 1
-        },
-        {
           "key": "Missouri",
           "n": 1
         },
         {
           "key": "Georgia",
           "n": 1
+        },
+        {
+          "key": "Texas",
+          "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 43
+          "n": 40
         },
         {
           "key": "mobile",
-          "n": 16
+          "n": 19
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 31
+          "n": 30
         },
         {
           "key": "Safari",
-          "n": 26
+          "n": 27
         },
         {
           "key": "Edge",
@@ -802,11 +848,11 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 32
+          "n": 28
         },
         {
           "key": "iOS",
-          "n": 16
+          "n": 19
         },
         {
           "key": "Windows",
@@ -814,7 +860,7 @@
         },
         {
           "key": "Linux",
-          "n": 3
+          "n": 4
         }
       ],
       "contactsBySource": [
@@ -850,7 +896,7 @@
       "links": [
         {
           "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
-          "n": 5
+          "n": 6
         },
         {
           "key": "https://bookshop.org/p/books/irreplaceable-how-ai-changes-everything-and-nothing-in-teaching-and-learning-maya-bialik/b8dd18397604204d",
@@ -861,37 +907,33 @@
           "n": 2
         },
         {
-          "key": "https://educatorsnotebook.com/",
-          "n": 1
-        },
-        {
-          "key": "https://peternilsson.us/consulting/about/Peter-Nilsson-Bio.pdf",
-          "n": 1
-        },
-        {
           "key": "https://www.solutiontree.com/irreplaceable.html",
           "n": 1
         },
         {
           "key": "https://schooledthemusical.com/",
           "n": 1
+        },
+        {
+          "key": "http://www.athenalab.io/",
+          "n": 1
         }
       ],
       "internalLinks": [
-        {
-          "key": "https://peternilsson.us/consulting/",
-          "n": 5
-        },
-        {
-          "key": "https://peternilsson.us/",
-          "n": 4
-        },
         {
           "key": "https://peternilsson.us/consulting/writing/",
           "n": 3
         },
         {
+          "key": "https://peternilsson.us/",
+          "n": 3
+        },
+        {
           "key": "https://peternilsson.us/consulting/schools/",
+          "n": 3
+        },
+        {
+          "key": "https://peternilsson.us/consulting/",
           "n": 3
         },
         {
@@ -917,28 +959,23 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-17T23:35:12.842Z",
-      "to": "2026-12-17T23:35:12.842Z",
+      "from": "2026-11-18T14:57:55.434Z",
+      "to": "2026-12-18T14:57:55.434Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 255,
-        "clicks": 124,
-        "links": 40,
-        "visitors": 178,
+        "views": 260,
+        "clicks": 126,
+        "links": 42,
+        "visitors": 183,
         "contacts": 18,
         "contactVisitors": 12,
         "days": 31,
         "medianPagesPerVisit": 1,
-        "medianDepth": 45,
+        "medianDepth": 44,
         "medianSecs": 10
       },
       "series": [
-        {
-          "d": "2026-11-17",
-          "views": 1,
-          "visitors": 1
-        },
         {
           "d": "2026-11-18",
           "views": 11,
@@ -1088,32 +1125,37 @@
           "d": "2026-12-17",
           "views": 7,
           "visitors": 5
+        },
+        {
+          "d": "2026-12-18",
+          "views": 6,
+          "visitors": 6
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 146,
-          "visitors": 135,
-          "depth": 40,
+          "n": 151,
+          "visitors": 140,
+          "depth": 39,
           "secs": 9,
-          "measured": 122
+          "measured": 126
         },
         {
           "key": "/consulting/",
-          "n": 44,
-          "visitors": 41,
-          "depth": 67,
+          "n": 45,
+          "visitors": 42,
+          "depth": 66,
           "secs": 13,
-          "measured": 39
+          "measured": 40
         },
         {
           "key": "/consulting/about/",
-          "n": 25,
-          "visitors": 23,
-          "depth": 80,
+          "n": 24,
+          "visitors": 22,
+          "depth": 79,
           "secs": 23,
-          "measured": 24
+          "measured": 23
         },
         {
           "key": "/consulting/writing/",
@@ -1205,15 +1247,15 @@
       "entries": [
         {
           "key": "/",
-          "n": 132
+          "n": 137
         },
         {
           "key": "/consulting/",
-          "n": 17
+          "n": 18
         },
         {
           "key": "/consulting/about/",
-          "n": 15
+          "n": 14
         },
         {
           "key": "/consulting/writing/",
@@ -1231,15 +1273,15 @@
       "exits": [
         {
           "key": "/",
-          "n": 108
+          "n": 113
         },
         {
           "key": "/consulting/",
-          "n": 23
+          "n": 24
         },
         {
           "key": "/consulting/about/",
-          "n": 19
+          "n": 18
         },
         {
           "key": "/consulting/writing/",
@@ -1257,11 +1299,11 @@
       "sources": [
         {
           "key": "direct",
-          "n": 100
+          "n": 102
         },
         {
           "key": "search",
-          "n": 84
+          "n": 87
         },
         {
           "key": "internal",
@@ -1275,7 +1317,7 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 78
+          "n": 80
         },
         {
           "key": "peternilsson.us",
@@ -1283,7 +1325,7 @@
         },
         {
           "key": "duckduckgo.com",
-          "n": 4
+          "n": 5
         },
         {
           "key": "aocr.org",
@@ -1302,7 +1344,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 211
+          "n": 215
         },
         {
           "key": "PL",
@@ -1359,12 +1401,16 @@
         {
           "key": "LT",
           "n": 1
+        },
+        {
+          "key": "ES",
+          "n": 1
         }
       ],
       "cities": [
         {
           "key": "Boston, Massachusetts",
-          "n": 30
+          "n": 31
         },
         {
           "key": "New York City, New York",
@@ -1376,7 +1422,7 @@
         },
         {
           "key": "Philadelphia, Pennsylvania",
-          "n": 12
+          "n": 14
         },
         {
           "key": "Kansas City, Missouri",
@@ -1392,7 +1438,7 @@
         },
         {
           "key": "Ashburn, Virginia",
-          "n": 6
+          "n": 7
         },
         {
           "key": "Somerville, Massachusetts",
@@ -1405,10 +1451,6 @@
         {
           "key": "Faisalabad, Punjab",
           "n": 5
-        },
-        {
-          "key": "Fort Wayne, Indiana",
-          "n": 4
         },
         {
           "key": "South Bend, Indiana",
@@ -1441,12 +1483,16 @@
         {
           "key": "Foxborough, Massachusetts",
           "n": 3
+        },
+        {
+          "key": "Fort Wayne, Indiana",
+          "n": 3
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 211
+          "n": 215
         },
         {
           "key": "PL",
@@ -1503,12 +1549,16 @@
         {
           "key": "LT",
           "n": 1
+        },
+        {
+          "key": "ES",
+          "n": 1
         }
       ],
       "states": [
         {
           "key": "Massachusetts",
-          "n": 56
+          "n": 57
         },
         {
           "key": "New York",
@@ -1516,7 +1566,7 @@
         },
         {
           "key": "Pennsylvania",
-          "n": 21
+          "n": 23
         },
         {
           "key": "California",
@@ -1531,16 +1581,16 @@
           "n": 10
         },
         {
-          "key": "Indiana",
-          "n": 9
-        },
-        {
           "key": "Colorado",
           "n": 9
         },
         {
+          "key": "Indiana",
+          "n": 8
+        },
+        {
           "key": "Virginia",
-          "n": 6
+          "n": 7
         },
         {
           "key": "New Jersey",
@@ -1583,6 +1633,10 @@
           "n": 2
         },
         {
+          "key": "Texas",
+          "n": 2
+        },
+        {
           "key": "Utah",
           "n": 2
         },
@@ -1592,10 +1646,6 @@
         },
         {
           "key": "Arkansas",
-          "n": 1
-        },
-        {
-          "key": "Texas",
           "n": 1
         },
         {
@@ -1610,11 +1660,11 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 193
+          "n": 196
         },
         {
           "key": "mobile",
-          "n": 54
+          "n": 56
         },
         {
           "key": "tablet",
@@ -1624,11 +1674,11 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 161
+          "n": 165
         },
         {
           "key": "Safari",
-          "n": 77
+          "n": 78
         },
         {
           "key": "Edge",
@@ -1646,7 +1696,7 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 118
+          "n": 120
         },
         {
           "key": "Windows",
@@ -1654,11 +1704,11 @@
         },
         {
           "key": "iOS",
-          "n": 56
+          "n": 58
         },
         {
           "key": "Linux",
-          "n": 12
+          "n": 13
         },
         {
           "key": "Android",
@@ -1721,11 +1771,11 @@
       ],
       "links": [
         {
-          "key": "https://schooledthemusical.com/",
-          "n": 8
+          "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
+          "n": 9
         },
         {
-          "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
+          "key": "https://schooledthemusical.com/",
           "n": 8
         },
         {
@@ -1749,15 +1799,15 @@
           "n": 3
         },
         {
+          "key": "http://www.athenalab.io/",
+          "n": 2
+        },
+        {
           "key": "https://exercisesfortherecoveryofchildhood.com/",
           "n": 1
         },
         {
           "key": "https://planningprocessillustrated.com/",
-          "n": 1
-        },
-        {
-          "key": "http://www.athenalab.io/",
           "n": 1
         },
         {
@@ -1813,20 +1863,20 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-17T23:35:12.842Z",
-      "to": "2026-12-17T23:35:12.842Z",
+      "from": "2025-12-18T14:57:55.434Z",
+      "to": "2026-12-18T14:57:55.434Z",
       "available": false,
       "granularity": "day",
       "totals": {
-        "views": 824,
-        "clicks": 424,
-        "links": 146,
-        "visitors": 544,
+        "views": 830,
+        "clicks": 426,
+        "links": 148,
+        "visitors": 550,
         "contacts": 37,
         "contactVisitors": 27,
-        "days": 75,
+        "days": 76,
         "medianPagesPerVisit": 1,
-        "medianDepth": 59,
+        "medianDepth": 58,
         "medianSecs": 11
       },
       "series": [
@@ -2204,24 +2254,29 @@
           "d": "2026-12-17",
           "views": 7,
           "visitors": 5
+        },
+        {
+          "d": "2026-12-18",
+          "views": 6,
+          "visitors": 6
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 481,
-          "visitors": 439,
+          "n": 486,
+          "visitors": 444,
           "depth": 47,
           "secs": 10,
-          "measured": 407
+          "measured": 411
         },
         {
           "key": "/consulting/",
-          "n": 125,
-          "visitors": 113,
+          "n": 126,
+          "visitors": 114,
           "depth": 79,
           "secs": 10,
-          "measured": 119
+          "measured": 120
         },
         {
           "key": "/consulting/about/",
@@ -2321,7 +2376,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 435
+          "n": 440
         },
         {
           "key": "/consulting/about/",
@@ -2329,7 +2384,7 @@
         },
         {
           "key": "/consulting/",
-          "n": 38
+          "n": 39
         },
         {
           "key": "/consulting/writing/",
@@ -2347,7 +2402,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 355
+          "n": 360
         },
         {
           "key": "/consulting/about/",
@@ -2355,7 +2410,7 @@
         },
         {
           "key": "/consulting/",
-          "n": 54
+          "n": 55
         },
         {
           "key": "/consulting/writing/",
@@ -2373,7 +2428,7 @@
       "sources": [
         {
           "key": "search",
-          "n": 298
+          "n": 302
         },
         {
           "key": "internal",
@@ -2381,7 +2436,7 @@
         },
         {
           "key": "direct",
-          "n": 257
+          "n": 259
         },
         {
           "key": "social",
@@ -2395,7 +2450,7 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 274
+          "n": 277
         },
         {
           "key": "peternilsson.us",
@@ -2403,7 +2458,7 @@
         },
         {
           "key": "duckduckgo.com",
-          "n": 13
+          "n": 14
         },
         {
           "key": "bing.com",
@@ -2434,7 +2489,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 740
+          "n": 745
         },
         {
           "key": "PL",
@@ -2524,15 +2579,15 @@
         },
         {
           "key": "Boston, Massachusetts",
-          "n": 35
+          "n": 36
         },
         {
           "key": "Philadelphia, Pennsylvania",
-          "n": 34
+          "n": 36
         },
         {
           "key": "Ashburn, Virginia",
-          "n": 31
+          "n": 32
         },
         {
           "key": "Pittsburgh, Pennsylvania",
@@ -2598,7 +2653,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 740
+          "n": 745
         },
         {
           "key": "PL",
@@ -2687,6 +2742,10 @@
         {
           "key": "LT",
           "n": 1
+        },
+        {
+          "key": "ES",
+          "n": 1
         }
       ],
       "states": [
@@ -2696,11 +2755,11 @@
         },
         {
           "key": "Pennsylvania",
-          "n": 97
+          "n": 99
         },
         {
           "key": "Massachusetts",
-          "n": 92
+          "n": 93
         },
         {
           "key": "Hawaii",
@@ -2708,7 +2767,7 @@
         },
         {
           "key": "Virginia",
-          "n": 34
+          "n": 35
         },
         {
           "key": "Indiana",
@@ -2736,7 +2795,7 @@
         },
         {
           "key": "Texas",
-          "n": 19
+          "n": 20
         },
         {
           "key": "Maine",
@@ -2846,11 +2905,11 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 574
+          "n": 577
         },
         {
           "key": "mobile",
-          "n": 234
+          "n": 237
         },
         {
           "key": "tablet",
@@ -2860,11 +2919,11 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 521
+          "n": 525
         },
         {
           "key": "Safari",
-          "n": 260
+          "n": 262
         },
         {
           "key": "Firefox",
@@ -2886,11 +2945,11 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 382
+          "n": 384
         },
         {
           "key": "iOS",
-          "n": 219
+          "n": 222
         },
         {
           "key": "Windows",
@@ -2902,7 +2961,7 @@
         },
         {
           "key": "Linux",
-          "n": 18
+          "n": 19
         },
         {
           "key": "Other",
@@ -2982,7 +3041,7 @@
         },
         {
           "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
-          "n": 20
+          "n": 21
         },
         {
           "key": "https://www.solutiontree.com/irreplaceable.html",
@@ -2998,7 +3057,7 @@
         },
         {
           "key": "http://www.athenalab.io/",
-          "n": 6
+          "n": 7
         },
         {
           "key": "https://distantreading.org/",
@@ -3066,19 +3125,19 @@
       "label": "All time",
       "short": "All",
       "from": "2026-10-04T07:39:33.300Z",
-      "to": "2026-12-17T23:35:12.842Z",
+      "to": "2026-12-18T14:57:55.434Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 824,
-        "clicks": 424,
-        "links": 146,
-        "visitors": 544,
+        "views": 830,
+        "clicks": 426,
+        "links": 148,
+        "visitors": 550,
         "contacts": 37,
         "contactVisitors": 27,
-        "days": 75,
+        "days": 76,
         "medianPagesPerVisit": 1,
-        "medianDepth": 59,
+        "medianDepth": 58,
         "medianSecs": 11
       },
       "series": [
@@ -3456,24 +3515,29 @@
           "d": "2026-12-17",
           "views": 7,
           "visitors": 5
+        },
+        {
+          "d": "2026-12-18",
+          "views": 6,
+          "visitors": 6
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 481,
-          "visitors": 439,
+          "n": 486,
+          "visitors": 444,
           "depth": 47,
           "secs": 10,
-          "measured": 407
+          "measured": 411
         },
         {
           "key": "/consulting/",
-          "n": 125,
-          "visitors": 113,
+          "n": 126,
+          "visitors": 114,
           "depth": 79,
           "secs": 10,
-          "measured": 119
+          "measured": 120
         },
         {
           "key": "/consulting/about/",
@@ -3573,7 +3637,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 435
+          "n": 440
         },
         {
           "key": "/consulting/about/",
@@ -3581,7 +3645,7 @@
         },
         {
           "key": "/consulting/",
-          "n": 38
+          "n": 39
         },
         {
           "key": "/consulting/writing/",
@@ -3599,7 +3663,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 355
+          "n": 360
         },
         {
           "key": "/consulting/about/",
@@ -3607,7 +3671,7 @@
         },
         {
           "key": "/consulting/",
-          "n": 54
+          "n": 55
         },
         {
           "key": "/consulting/writing/",
@@ -3625,7 +3689,7 @@
       "sources": [
         {
           "key": "search",
-          "n": 298
+          "n": 302
         },
         {
           "key": "internal",
@@ -3633,7 +3697,7 @@
         },
         {
           "key": "direct",
-          "n": 257
+          "n": 259
         },
         {
           "key": "social",
@@ -3647,7 +3711,7 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 274
+          "n": 277
         },
         {
           "key": "peternilsson.us",
@@ -3655,7 +3719,7 @@
         },
         {
           "key": "duckduckgo.com",
-          "n": 13
+          "n": 14
         },
         {
           "key": "bing.com",
@@ -3686,7 +3750,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 740
+          "n": 745
         },
         {
           "key": "PL",
@@ -3776,15 +3840,15 @@
         },
         {
           "key": "Boston, Massachusetts",
-          "n": 35
+          "n": 36
         },
         {
           "key": "Philadelphia, Pennsylvania",
-          "n": 34
+          "n": 36
         },
         {
           "key": "Ashburn, Virginia",
-          "n": 31
+          "n": 32
         },
         {
           "key": "Pittsburgh, Pennsylvania",
@@ -3850,7 +3914,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 740
+          "n": 745
         },
         {
           "key": "PL",
@@ -3939,6 +4003,10 @@
         {
           "key": "LT",
           "n": 1
+        },
+        {
+          "key": "ES",
+          "n": 1
         }
       ],
       "states": [
@@ -3948,11 +4016,11 @@
         },
         {
           "key": "Pennsylvania",
-          "n": 97
+          "n": 99
         },
         {
           "key": "Massachusetts",
-          "n": 92
+          "n": 93
         },
         {
           "key": "Hawaii",
@@ -3960,7 +4028,7 @@
         },
         {
           "key": "Virginia",
-          "n": 34
+          "n": 35
         },
         {
           "key": "Indiana",
@@ -3988,7 +4056,7 @@
         },
         {
           "key": "Texas",
-          "n": 19
+          "n": 20
         },
         {
           "key": "Maine",
@@ -4098,11 +4166,11 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 574
+          "n": 577
         },
         {
           "key": "mobile",
-          "n": 234
+          "n": 237
         },
         {
           "key": "tablet",
@@ -4112,11 +4180,11 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 521
+          "n": 525
         },
         {
           "key": "Safari",
-          "n": 260
+          "n": 262
         },
         {
           "key": "Firefox",
@@ -4138,11 +4206,11 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 382
+          "n": 384
         },
         {
           "key": "iOS",
-          "n": 219
+          "n": 222
         },
         {
           "key": "Windows",
@@ -4154,7 +4222,7 @@
         },
         {
           "key": "Linux",
-          "n": 18
+          "n": 19
         },
         {
           "key": "Other",
@@ -4234,7 +4302,7 @@
         },
         {
           "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
-          "n": 20
+          "n": 21
         },
         {
           "key": "https://www.solutiontree.com/irreplaceable.html",
@@ -4250,7 +4318,7 @@
         },
         {
           "key": "http://www.athenalab.io/",
-          "n": 6
+          "n": 7
         },
         {
           "key": "https://distantreading.org/",
