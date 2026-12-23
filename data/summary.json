@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T15:48:12.762Z",
+  "generated": "2026-12-23T00:25:51.788Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -17,15 +17,15 @@
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-21T15:48:12.762Z",
-      "to": "2026-12-22T15:48:12.762Z",
+      "from": "2026-12-22T00:25:51.788Z",
+      "to": "2026-12-23T00:25:51.788Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 11,
+        "views": 13,
         "clicks": 7,
         "links": 3,
-        "visitors": 9,
+        "visitors": 11,
         "contacts": 0,
         "contactVisitors": 0,
         "days": 2,
@@ -34,51 +34,6 @@
         "medianSecs": 10
       },
       "series": [
-        {
-          "t": "2026-12-21T16:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-21T17:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-21T18:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-21T19:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-21T20:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "t": "2026-12-21T21:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-21T22:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-21T23:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-22T00:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-12-22T01:00:00.000Z",
           "views": 1,
@@ -153,14 +108,59 @@
           "t": "2026-12-22T15:00:00.000Z",
           "views": 0,
           "visitors": 0
+        },
+        {
+          "t": "2026-12-22T16:00:00.000Z",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "t": "2026-12-22T17:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-22T18:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-22T19:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-22T20:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-22T21:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-22T22:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-22T23:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-23T00:00:00.000Z",
+          "views": 2,
+          "visitors": 2
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 9,
-          "visitors": 9,
-          "depth": 45,
+          "n": 11,
+          "visitors": 11,
+          "depth": 27,
           "secs": 8,
           "measured": 5
         },
@@ -190,13 +190,13 @@
       "entries": [
         {
           "key": "/",
-          "n": 9
+          "n": 11
         }
       ],
       "exits": [
         {
           "key": "/",
-          "n": 8
+          "n": 10
         },
         {
           "key": "/consulting/",
@@ -206,11 +206,11 @@
       "sources": [
         {
           "key": "direct",
-          "n": 5
+          "n": 8
         },
         {
           "key": "search",
-          "n": 4
+          "n": 3
         },
         {
           "key": "internal",
@@ -220,7 +220,7 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 4
+          "n": 3
         },
         {
           "key": "peternilsson.us",
@@ -231,7 +231,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 6
+          "n": 8
         },
         {
           "key": "EC",
@@ -260,8 +260,8 @@
           "n": 3
         },
         {
-          "key": "Port Angeles, Washington",
-          "n": 1
+          "key": "Philadelphia, Pennsylvania",
+          "n": 2
         },
         {
           "key": "Quito, Pichincha",
@@ -290,12 +290,16 @@
         {
           "key": "Framingham, Massachusetts",
           "n": 1
+        },
+        {
+          "key": "Charlemont, Massachusetts",
+          "n": 1
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 6
+          "n": 8
         },
         {
           "key": "EC",
@@ -321,11 +325,11 @@
       "states": [
         {
           "key": "Massachusetts",
-          "n": 5
+          "n": 6
         },
         {
-          "key": "Washington",
-          "n": 1
+          "key": "Pennsylvania",
+          "n": 2
         }
       ],
       "devices": [
@@ -335,13 +339,17 @@
         },
         {
           "key": "mobile",
-          "n": 1
+          "n": 3
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 11
+          "n": 10
+        },
+        {
+          "key": "Safari",
+          "n": 3
         }
       ],
       "systems": [
@@ -355,7 +363,7 @@
         },
         {
           "key": "iOS",
-          "n": 1
+          "n": 3
         },
         {
           "key": "Linux",
@@ -395,15 +403,15 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-15T15:48:12.762Z",
-      "to": "2026-12-22T15:48:12.762Z",
+      "from": "2026-12-16T00:25:51.788Z",
+      "to": "2026-12-23T00:25:51.788Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 56,
-        "clicks": 32,
-        "links": 10,
-        "visitors": 41,
+        "views": 55,
+        "clicks": 31,
+        "links": 9,
+        "visitors": 40,
         "contacts": 3,
         "contactVisitors": 3,
         "days": 8,
@@ -412,11 +420,6 @@
         "medianSecs": 12
       },
       "series": [
-        {
-          "d": "2026-12-15",
-          "views": 4,
-          "visitors": 4
-        },
         {
           "d": "2026-12-16",
           "views": 11,
@@ -449,18 +452,23 @@
         },
         {
           "d": "2026-12-22",
-          "views": 10,
-          "visitors": 8
+          "views": 11,
+          "visitors": 9
+        },
+        {
+          "d": "2026-12-23",
+          "views": 2,
+          "visitors": 2
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 32,
-          "visitors": 32,
+          "n": 31,
+          "visitors": 31,
           "depth": 43,
           "secs": 11,
-          "measured": 26
+          "measured": 24
         },
         {
           "key": "/consulting/",
@@ -528,7 +536,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 32
+          "n": 31
         },
         {
           "key": "/consulting/",
@@ -550,7 +558,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 24
+          "n": 23
         },
         {
           "key": "/consulting/",
@@ -576,7 +584,7 @@
         },
         {
           "key": "search",
-          "n": 19
+          "n": 18
         },
         {
           "key": "internal",
@@ -586,7 +594,7 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 17
+          "n": 16
         },
         {
           "key": "peternilsson.us",
@@ -605,7 +613,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 48
+          "n": 47
         },
         {
           "key": "ES",
@@ -643,7 +651,7 @@
       "cities": [
         {
           "key": "Philadelphia, Pennsylvania",
-          "n": 10
+          "n": 8
         },
         {
           "key": "Ashburn, Virginia",
@@ -725,7 +733,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 48
+          "n": 47
         },
         {
           "key": "ES",
@@ -763,11 +771,11 @@
       "states": [
         {
           "key": "Massachusetts",
-          "n": 15
+          "n": 16
         },
         {
           "key": "Pennsylvania",
-          "n": 14
+          "n": 12
         },
         {
           "key": "New York",
@@ -797,21 +805,21 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 45
+          "n": 42
         },
         {
           "key": "mobile",
-          "n": 11
+          "n": 13
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 38
+          "n": 35
         },
         {
           "key": "Safari",
-          "n": 16
+          "n": 18
         },
         {
           "key": "Firefox",
@@ -825,11 +833,11 @@
       "systems": [
         {
           "key": "macOS",
-          "n": 33
+          "n": 30
         },
         {
           "key": "iOS",
-          "n": 11
+          "n": 13
         },
         {
           "key": "Windows",
@@ -873,7 +881,7 @@
       "links": [
         {
           "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
-          "n": 5
+          "n": 4
         },
         {
           "key": "https://schooledthemusical.com/",
@@ -924,28 +932,23 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-22T15:48:12.762Z",
-      "to": "2026-12-22T15:48:12.762Z",
+      "from": "2026-11-23T00:25:51.788Z",
+      "to": "2026-12-23T00:25:51.788Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 247,
+        "views": 249,
         "clicks": 127,
         "links": 43,
-        "visitors": 174,
+        "visitors": 176,
         "contacts": 16,
         "contactVisitors": 11,
         "days": 31,
         "medianPagesPerVisit": 1,
-        "medianDepth": 45,
+        "medianDepth": 44,
         "medianSecs": 10
       },
       "series": [
-        {
-          "d": "2026-11-22",
-          "views": 1,
-          "visitors": 1
-        },
         {
           "d": "2026-11-23",
           "views": 11,
@@ -1093,18 +1096,23 @@
         },
         {
           "d": "2026-12-22",
-          "views": 10,
-          "visitors": 8
+          "views": 11,
+          "visitors": 9
+        },
+        {
+          "d": "2026-12-23",
+          "views": 2,
+          "visitors": 2
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 145,
-          "visitors": 136,
+          "n": 147,
+          "visitors": 138,
           "depth": 40,
           "secs": 9,
-          "measured": 119
+          "measured": 120
         },
         {
           "key": "/consulting/",
@@ -1212,7 +1220,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 136
+          "n": 138
         },
         {
           "key": "/consulting/about/",
@@ -1238,7 +1246,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 106
+          "n": 108
         },
         {
           "key": "/consulting/",
@@ -1264,7 +1272,7 @@
       "sources": [
         {
           "key": "direct",
-          "n": 96
+          "n": 98
         },
         {
           "key": "search",
@@ -1309,7 +1317,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 201
+          "n": 203
         },
         {
           "key": "PL",
@@ -1394,11 +1402,11 @@
           "n": 27
         },
         {
-          "key": "Gdynia, Pomerania",
-          "n": 14
+          "key": "Philadelphia, Pennsylvania",
+          "n": 16
         },
         {
-          "key": "Philadelphia, Pennsylvania",
+          "key": "Gdynia, Pomerania",
           "n": 14
         },
         {
@@ -1469,7 +1477,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 201
+          "n": 203
         },
         {
           "key": "PL",
@@ -1547,7 +1555,7 @@
       "states": [
         {
           "key": "Massachusetts",
-          "n": 57
+          "n": 58
         },
         {
           "key": "New York",
@@ -1555,7 +1563,7 @@
         },
         {
           "key": "Pennsylvania",
-          "n": 23
+          "n": 25
         },
         {
           "key": "California",
@@ -1586,11 +1594,11 @@
           "n": 5
         },
         {
-          "key": "New Jersey",
-          "n": 4
+          "key": "Maine",
+          "n": 3
         },
         {
-          "key": "Maine",
+          "key": "New Jersey",
           "n": 3
         },
         {
@@ -1653,7 +1661,7 @@
         },
         {
           "key": "mobile",
-          "n": 54
+          "n": 56
         },
         {
           "key": "tablet",
@@ -1667,7 +1675,7 @@
         },
         {
           "key": "Safari",
-          "n": 71
+          "n": 73
         },
         {
           "key": "Edge",
@@ -1689,7 +1697,7 @@
         },
         {
           "key": "iOS",
-          "n": 55
+          "n": 57
         },
         {
           "key": "Windows",
@@ -1848,18 +1856,18 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-22T15:48:12.762Z",
-      "to": "2026-12-22T15:48:12.762Z",
+      "from": "2025-12-23T00:25:51.788Z",
+      "to": "2026-12-23T00:25:51.788Z",
       "available": false,
       "granularity": "day",
       "totals": {
-        "views": 858,
+        "views": 861,
         "clicks": 443,
         "links": 153,
-        "visitors": 569,
+        "visitors": 572,
         "contacts": 38,
         "contactVisitors": 28,
-        "days": 80,
+        "days": 81,
         "medianPagesPerVisit": 1,
         "medianDepth": 58,
         "medianSecs": 11
@@ -2262,18 +2270,23 @@
         },
         {
           "d": "2026-12-22",
-          "views": 10,
-          "visitors": 8
+          "views": 11,
+          "visitors": 9
+        },
+        {
+          "d": "2026-12-23",
+          "views": 2,
+          "visitors": 2
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 502,
-          "visitors": 460,
+          "n": 505,
+          "visitors": 463,
           "depth": 47,
           "secs": 10,
-          "measured": 423
+          "measured": 424
         },
         {
           "key": "/consulting/",
@@ -2381,7 +2394,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 456
+          "n": 459
         },
         {
           "key": "/consulting/about/",
@@ -2407,7 +2420,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 371
+          "n": 374
         },
         {
           "key": "/consulting/about/",
@@ -2441,7 +2454,7 @@
         },
         {
           "key": "direct",
-          "n": 268
+          "n": 271
         },
         {
           "key": "social",
@@ -2494,7 +2507,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 766
+          "n": 769
         },
         {
           "key": "PL",
@@ -2588,7 +2601,7 @@
         },
         {
           "key": "Philadelphia, Pennsylvania",
-          "n": 36
+          "n": 38
         },
         {
           "key": "Ashburn, Virginia",
@@ -2658,7 +2671,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 766
+          "n": 769
         },
         {
           "key": "PL",
@@ -2780,11 +2793,11 @@
         },
         {
           "key": "Massachusetts",
-          "n": 103
+          "n": 104
         },
         {
           "key": "Pennsylvania",
-          "n": 99
+          "n": 101
         },
         {
           "key": "Hawaii",
@@ -2934,7 +2947,7 @@
         },
         {
           "key": "mobile",
-          "n": 242
+          "n": 245
         },
         {
           "key": "tablet",
@@ -2948,7 +2961,7 @@
         },
         {
           "key": "Safari",
-          "n": 266
+          "n": 269
         },
         {
           "key": "Firefox",
@@ -2974,7 +2987,7 @@
         },
         {
           "key": "iOS",
-          "n": 227
+          "n": 230
         },
         {
           "key": "Windows",
@@ -3150,17 +3163,17 @@
       "label": "All time",
       "short": "All",
       "from": "2026-10-04T07:39:33.300Z",
-      "to": "2026-12-22T15:48:12.762Z",
+      "to": "2026-12-23T00:25:51.788Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 858,
+        "views": 861,
         "clicks": 443,
         "links": 153,
-        "visitors": 569,
+        "visitors": 572,
         "contacts": 38,
         "contactVisitors": 28,
-        "days": 80,
+        "days": 81,
         "medianPagesPerVisit": 1,
         "medianDepth": 58,
         "medianSecs": 11
@@ -3563,18 +3576,23 @@
         },
         {
           "d": "2026-12-22",
-          "views": 10,
-          "visitors": 8
+          "views": 11,
+          "visitors": 9
+        },
+        {
+          "d": "2026-12-23",
+          "views": 2,
+          "visitors": 2
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 502,
-          "visitors": 460,
+          "n": 505,
+          "visitors": 463,
           "depth": 47,
           "secs": 10,
-          "measured": 423
+          "measured": 424
         },
         {
           "key": "/consulting/",
@@ -3682,7 +3700,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 456
+          "n": 459
         },
         {
           "key": "/consulting/about/",
@@ -3708,7 +3726,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 371
+          "n": 374
         },
         {
           "key": "/consulting/about/",
@@ -3742,7 +3760,7 @@
         },
         {
           "key": "direct",
-          "n": 268
+          "n": 271
         },
         {
           "key": "social",
@@ -3795,7 +3813,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 766
+          "n": 769
         },
         {
           "key": "PL",
@@ -3889,7 +3907,7 @@
         },
         {
           "key": "Philadelphia, Pennsylvania",
-          "n": 36
+          "n": 38
         },
         {
           "key": "Ashburn, Virginia",
@@ -3959,7 +3977,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 766
+          "n": 769
         },
         {
           "key": "PL",
@@ -4081,11 +4099,11 @@
         },
         {
           "key": "Massachusetts",
-          "n": 103
+          "n": 104
         },
         {
           "key": "Pennsylvania",
-          "n": 99
+          "n": 101
         },
         {
           "key": "Hawaii",
@@ -4235,7 +4253,7 @@
         },
         {
           "key": "mobile",
-          "n": 242
+          "n": 245
         },
         {
           "key": "tablet",
@@ -4249,7 +4267,7 @@
         },
         {
           "key": "Safari",
-          "n": 266
+          "n": 269
         },
         {
           "key": "Firefox",
@@ -4275,7 +4293,7 @@
         },
         {
           "key": "iOS",
-          "n": 227
+          "n": 230
         },
         {
           "key": "Windows",
