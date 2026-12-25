@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T15:38:51.618Z",
+  "generated": "2026-12-25T23:55:19.601Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -17,8 +17,8 @@
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-24T15:38:51.618Z",
-      "to": "2026-12-25T15:38:51.618Z",
+      "from": "2026-12-24T23:55:19.601Z",
+      "to": "2026-12-25T23:55:19.601Z",
       "available": true,
       "granularity": "hour",
       "totals": {
@@ -34,46 +34,6 @@
         "medianSecs": null
       },
       "series": [
-        {
-          "t": "2026-12-24T16:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-24T17:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-24T18:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-24T19:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-24T20:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-24T21:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-24T22:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-24T23:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-12-25T00:00:00.000Z",
           "views": 0,
@@ -151,6 +111,46 @@
         },
         {
           "t": "2026-12-25T15:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-25T16:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-25T17:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-25T18:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-25T19:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-25T20:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-25T21:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-25T22:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-25T23:00:00.000Z",
           "views": 0,
           "visitors": 0
         }
@@ -243,28 +243,23 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-18T15:38:51.618Z",
-      "to": "2026-12-25T15:38:51.618Z",
+      "from": "2026-12-18T23:55:19.601Z",
+      "to": "2026-12-25T23:55:19.601Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 42,
-        "clicks": 20,
-        "links": 5,
-        "visitors": 28,
+        "views": 37,
+        "clicks": 18,
+        "links": 4,
+        "visitors": 24,
         "contacts": 1,
         "contactVisitors": 1,
-        "days": 8,
+        "days": 7,
         "medianPagesPerVisit": 1,
         "medianDepth": 55,
-        "medianSecs": 12
+        "medianSecs": 11
       },
       "series": [
-        {
-          "d": "2026-12-18",
-          "views": 5,
-          "visitors": 4
-        },
         {
           "d": "2026-12-19",
           "views": 7,
@@ -304,11 +299,11 @@
       "pages": [
         {
           "key": "/",
-          "n": 27,
-          "visitors": 25,
-          "depth": 49,
-          "secs": 9,
-          "measured": 15
+          "n": 24,
+          "visitors": 22,
+          "depth": 36,
+          "secs": 8,
+          "measured": 12
         },
         {
           "key": "/consulting/",
@@ -320,11 +315,11 @@
         },
         {
           "key": "/consulting/writing/",
-          "n": 4,
-          "visitors": 4,
-          "depth": 34,
-          "secs": 19,
-          "measured": 4
+          "n": 2,
+          "visitors": 2,
+          "depth": 54,
+          "secs": 28,
+          "measured": 2
         },
         {
           "key": "/consulting/schools/",
@@ -344,10 +339,6 @@
         }
       ],
       "journeys": [
-        {
-          "key": "/ → /consulting/writing/",
-          "n": 1
-        },
         {
           "key": "/ → /consulting/",
           "n": 1
@@ -372,11 +363,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 25
-        },
-        {
-          "key": "/consulting/writing/",
-          "n": 1
+          "n": 22
         },
         {
           "key": "/consulting/",
@@ -390,7 +377,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 19
+          "n": 17
         },
         {
           "key": "/consulting/",
@@ -398,7 +385,7 @@
         },
         {
           "key": "/consulting/writing/",
-          "n": 3
+          "n": 1
         },
         {
           "key": "/consulting/about/",
@@ -412,25 +399,25 @@
       "sources": [
         {
           "key": "direct",
-          "n": 20
+          "n": 19
         },
         {
           "key": "internal",
-          "n": 12
+          "n": 11
         },
         {
           "key": "search",
-          "n": 10
+          "n": 7
         }
       ],
       "referrers": [
         {
           "key": "peternilsson.us",
-          "n": 12
+          "n": 11
         },
         {
           "key": "google.com",
-          "n": 9
+          "n": 6
         },
         {
           "key": "bing.com",
@@ -441,7 +428,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 32
+          "n": 27
         },
         {
           "key": "JP",
@@ -490,14 +477,6 @@
           "n": 6
         },
         {
-          "key": "Boston, Massachusetts",
-          "n": 4
-        },
-        {
-          "key": "New York City, New York",
-          "n": 3
-        },
-        {
           "key": "Washington, District of Columbia",
           "n": 3
         },
@@ -510,12 +489,12 @@
           "n": 3
         },
         {
-          "key": "Philadelphia, Pennsylvania",
-          "n": 2
+          "key": "Boston, Massachusetts",
+          "n": 3
         },
         {
-          "key": "Natick, Massachusetts",
-          "n": 1
+          "key": "Philadelphia, Pennsylvania",
+          "n": 2
         },
         {
           "key": "Tokyo, Tokyo",
@@ -564,12 +543,20 @@
         {
           "key": "Charlemont, Massachusetts",
           "n": 1
+        },
+        {
+          "key": "Helsinki, Uusimaa",
+          "n": 1
+        },
+        {
+          "key": "Santiago, Santiago Metropolitan",
+          "n": 1
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 32
+          "n": 27
         },
         {
           "key": "JP",
@@ -615,11 +602,7 @@
       "states": [
         {
           "key": "Massachusetts",
-          "n": 11
-        },
-        {
-          "key": "New York",
-          "n": 6
+          "n": 9
         },
         {
           "key": "Michigan",
@@ -627,6 +610,10 @@
         },
         {
           "key": "District of Columbia",
+          "n": 3
+        },
+        {
+          "key": "New York",
           "n": 3
         },
         {
@@ -653,21 +640,21 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 28
+          "n": 24
         },
         {
           "key": "mobile",
-          "n": 14
+          "n": 13
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 28
+          "n": 24
         },
         {
           "key": "Safari",
-          "n": 13
+          "n": 12
         },
         {
           "key": "Edge",
@@ -676,12 +663,12 @@
       ],
       "systems": [
         {
-          "key": "macOS",
-          "n": 16
+          "key": "iOS",
+          "n": 13
         },
         {
-          "key": "iOS",
-          "n": 14
+          "key": "macOS",
+          "n": 12
         },
         {
           "key": "Windows",
@@ -713,7 +700,7 @@
       "links": [
         {
           "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
-          "n": 3
+          "n": 2
         },
         {
           "key": "https://exercisesfortherecoveryofchildhood.com/",
@@ -731,7 +718,7 @@
         },
         {
           "key": "https://peternilsson.us/consulting/writing/",
-          "n": 4
+          "n": 3
         },
         {
           "key": "https://peternilsson.us/consulting/schools/",
@@ -748,28 +735,23 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-25T15:38:51.618Z",
-      "to": "2026-12-25T15:38:51.618Z",
+      "from": "2026-11-25T23:55:19.601Z",
+      "to": "2026-12-25T23:55:19.601Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 233,
+        "views": 231,
         "clicks": 116,
         "links": 40,
-        "visitors": 167,
+        "visitors": 165,
         "contacts": 15,
         "contactVisitors": 10,
-        "days": 31,
+        "days": 30,
         "medianPagesPerVisit": 1,
         "medianDepth": 47,
         "medianSecs": 10
       },
       "series": [
-        {
-          "d": "2026-11-25",
-          "views": 2,
-          "visitors": 2
-        },
         {
           "d": "2026-11-26",
           "views": 4,
@@ -924,11 +906,11 @@
       "pages": [
         {
           "key": "/",
-          "n": 139,
-          "visitors": 131,
+          "n": 137,
+          "visitors": 129,
           "depth": 40,
           "secs": 9,
-          "measured": 108
+          "measured": 107
         },
         {
           "key": "/consulting/",
@@ -1036,7 +1018,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 131
+          "n": 129
         },
         {
           "key": "/consulting/about/",
@@ -1062,7 +1044,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 103
+          "n": 101
         },
         {
           "key": "/consulting/",
@@ -1088,11 +1070,11 @@
       "sources": [
         {
           "key": "direct",
-          "n": 95
+          "n": 94
         },
         {
           "key": "search",
-          "n": 74
+          "n": 73
         },
         {
           "key": "internal",
@@ -1106,7 +1088,7 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 66
+          "n": 65
         },
         {
           "key": "peternilsson.us",
@@ -1133,7 +1115,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 191
+          "n": 189
         },
         {
           "key": "PL",
@@ -1293,7 +1275,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 191
+          "n": 189
         },
         {
           "key": "PL",
@@ -1414,10 +1396,6 @@
           "n": 5
         },
         {
-          "key": "Texas",
-          "n": 3
-        },
-        {
           "key": "Maine",
           "n": 3
         },
@@ -1450,8 +1428,8 @@
           "n": 2
         },
         {
-          "key": "Florida",
-          "n": 1
+          "key": "Texas",
+          "n": 2
         },
         {
           "key": "Maryland",
@@ -1465,11 +1443,11 @@
       "devices": [
         {
           "key": "desktop",
-          "n": 168
+          "n": 167
         },
         {
           "key": "mobile",
-          "n": 58
+          "n": 57
         },
         {
           "key": "tablet",
@@ -1479,7 +1457,7 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 154
+          "n": 153
         },
         {
           "key": "Safari",
@@ -1495,7 +1473,7 @@
         },
         {
           "key": "Other",
-          "n": 2
+          "n": 1
         }
       ],
       "systems": [
@@ -1505,11 +1483,11 @@
         },
         {
           "key": "iOS",
-          "n": 60
+          "n": 59
         },
         {
           "key": "Windows",
-          "n": 45
+          "n": 44
         },
         {
           "key": "Linux",
@@ -1656,8 +1634,8 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-25T15:38:51.618Z",
-      "to": "2026-12-25T15:38:51.618Z",
+      "from": "2025-12-25T23:55:19.601Z",
+      "to": "2026-12-25T23:55:19.601Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -2981,7 +2959,7 @@
       "label": "All time",
       "short": "All",
       "from": "2026-10-04T07:39:33.300Z",
-      "to": "2026-12-25T15:38:51.618Z",
+      "to": "2026-12-25T23:55:19.601Z",
       "available": true,
       "granularity": "day",
       "totals": {
