@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T23:55:19.601Z",
+  "generated": "2026-12-26T14:51:22.725Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -10,105 +10,30 @@
   ],
   "span": {
     "first": "2026-10-04T07:39:33.300Z",
-    "days": 83
+    "days": 84
   },
   "ranges": {
     "24h": {
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-24T23:55:19.601Z",
-      "to": "2026-12-25T23:55:19.601Z",
+      "from": "2026-12-25T14:51:22.725Z",
+      "to": "2026-12-26T14:51:22.725Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 1,
-        "clicks": 0,
-        "links": 0,
-        "visitors": 1,
+        "views": 3,
+        "clicks": 2,
+        "links": 2,
+        "visitors": 3,
         "contacts": 0,
         "contactVisitors": 0,
         "days": 1,
         "medianPagesPerVisit": 1,
-        "medianDepth": null,
-        "medianSecs": null
+        "medianDepth": 67,
+        "medianSecs": 23
       },
       "series": [
-        {
-          "t": "2026-12-25T00:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T01:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T02:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T03:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T04:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T05:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T06:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T07:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T08:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T09:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T10:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T11:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T12:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "t": "2026-12-25T13:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-25T14:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-12-25T15:00:00.000Z",
           "views": 0,
@@ -153,85 +78,186 @@
           "t": "2026-12-25T23:00:00.000Z",
           "views": 0,
           "visitors": 0
+        },
+        {
+          "t": "2026-12-26T00:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-26T01:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-26T02:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-26T03:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-26T04:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-26T05:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-26T06:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-26T07:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-26T08:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-26T09:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-26T10:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-26T11:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-26T12:00:00.000Z",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "t": "2026-12-26T13:00:00.000Z",
+          "views": 1,
+          "visitors": 1
+        },
+        {
+          "t": "2026-12-26T14:00:00.000Z",
+          "views": 1,
+          "visitors": 1
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 1,
-          "visitors": 1,
-          "depth": null,
-          "secs": null,
-          "measured": 0
+          "n": 3,
+          "visitors": 3,
+          "depth": 67,
+          "secs": 23,
+          "measured": 3
         }
       ],
       "journeys": [],
       "entries": [
         {
           "key": "/",
-          "n": 1
+          "n": 3
         }
       ],
       "exits": [
         {
           "key": "/",
-          "n": 1
+          "n": 3
         }
       ],
       "sources": [
         {
-          "key": "direct",
-          "n": 1
+          "key": "search",
+          "n": 3
         }
       ],
-      "referrers": [],
+      "referrers": [
+        {
+          "key": "google.com",
+          "n": 3
+        }
+      ],
       "campaigns": [],
       "countries": [
         {
           "key": "US",
-          "n": 1
+          "n": 3
         }
       ],
       "cities": [
         {
-          "key": "Port Arthur, Texas",
+          "key": "Ashburn, Virginia",
+          "n": 1
+        },
+        {
+          "key": "Washington, District of Columbia",
+          "n": 1
+        },
+        {
+          "key": "Boca Raton, Florida",
           "n": 1
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 1
+          "n": 3
         }
       ],
       "states": [
         {
-          "key": "Texas",
+          "key": "Virginia",
+          "n": 1
+        },
+        {
+          "key": "District of Columbia",
+          "n": 1
+        },
+        {
+          "key": "Florida",
           "n": 1
         }
       ],
       "devices": [
         {
-          "key": "desktop",
-          "n": 1
+          "key": "mobile",
+          "n": 3
         }
       ],
       "browsers": [
         {
-          "key": "Chrome",
-          "n": 1
+          "key": "Safari",
+          "n": 3
         }
       ],
       "systems": [
         {
-          "key": "Linux",
-          "n": 1
+          "key": "iOS",
+          "n": 3
         }
       ],
       "contactsBySource": [],
       "contactsByPage": [],
       "contactsByEntry": [],
-      "links": [],
+      "links": [
+        {
+          "key": "https://schooledthemusical.com/",
+          "n": 2
+        }
+      ],
       "internalLinks": [],
       "dataCenter": {
         "views": 0,
@@ -243,27 +269,27 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-18T23:55:19.601Z",
-      "to": "2026-12-25T23:55:19.601Z",
+      "from": "2026-12-19T14:51:22.725Z",
+      "to": "2026-12-26T14:51:22.725Z",
       "available": true,
       "granularity": "day",
       "totals": {
         "views": 37,
-        "clicks": 18,
-        "links": 4,
-        "visitors": 24,
-        "contacts": 1,
-        "contactVisitors": 1,
-        "days": 7,
+        "clicks": 17,
+        "links": 6,
+        "visitors": 26,
+        "contacts": 0,
+        "contactVisitors": 0,
+        "days": 8,
         "medianPagesPerVisit": 1,
         "medianDepth": 55,
-        "medianSecs": 11
+        "medianSecs": 13
       },
       "series": [
         {
           "d": "2026-12-19",
-          "views": 7,
-          "visitors": 3
+          "views": 4,
+          "visitors": 2
         },
         {
           "d": "2026-12-20",
@@ -294,24 +320,29 @@
           "d": "2026-12-25",
           "views": 1,
           "visitors": 1
+        },
+        {
+          "d": "2026-12-26",
+          "views": 3,
+          "visitors": 3
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 24,
-          "visitors": 22,
+          "n": 26,
+          "visitors": 24,
           "depth": 36,
-          "secs": 8,
-          "measured": 12
+          "secs": 9,
+          "measured": 14
         },
         {
           "key": "/consulting/",
-          "n": 8,
-          "visitors": 6,
+          "n": 6,
+          "visitors": 5,
           "depth": 55,
-          "secs": 10,
-          "measured": 7
+          "secs": 11,
+          "measured": 5
         },
         {
           "key": "/consulting/writing/",
@@ -340,10 +371,6 @@
       ],
       "journeys": [
         {
-          "key": "/ → /consulting/",
-          "n": 1
-        },
-        {
           "key": "/ → /consulting/ → /consulting/writing/",
           "n": 1
         },
@@ -363,7 +390,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 22
+          "n": 24
         },
         {
           "key": "/consulting/",
@@ -377,11 +404,11 @@
       "exits": [
         {
           "key": "/",
-          "n": 17
+          "n": 20
         },
         {
           "key": "/consulting/",
-          "n": 4
+          "n": 3
         },
         {
           "key": "/consulting/writing/",
@@ -403,21 +430,21 @@
         },
         {
           "key": "internal",
-          "n": 11
+          "n": 9
         },
         {
           "key": "search",
-          "n": 7
+          "n": 9
         }
       ],
       "referrers": [
         {
           "key": "peternilsson.us",
-          "n": 11
+          "n": 9
         },
         {
           "key": "google.com",
-          "n": 6
+          "n": 8
         },
         {
           "key": "bing.com",
@@ -477,10 +504,6 @@
           "n": 6
         },
         {
-          "key": "Washington, District of Columbia",
-          "n": 3
-        },
-        {
           "key": "South Deerfield, Massachusetts",
           "n": 3
         },
@@ -493,6 +516,10 @@
           "n": 3
         },
         {
+          "key": "Ashburn, Virginia",
+          "n": 2
+        },
+        {
           "key": "Philadelphia, Pennsylvania",
           "n": 2
         },
@@ -502,10 +529,6 @@
         },
         {
           "key": "Singapore",
-          "n": 1
-        },
-        {
-          "key": "Ashburn, Virginia",
           "n": 1
         },
         {
@@ -550,6 +573,10 @@
         },
         {
           "key": "Santiago, Santiago Metropolitan",
+          "n": 1
+        },
+        {
+          "key": "Bordeaux, New Aquitaine",
           "n": 1
         }
       ],
@@ -609,20 +636,16 @@
           "n": 6
         },
         {
-          "key": "District of Columbia",
-          "n": 3
-        },
-        {
           "key": "New York",
           "n": 3
         },
         {
-          "key": "Pennsylvania",
+          "key": "Virginia",
           "n": 2
         },
         {
-          "key": "Virginia",
-          "n": 1
+          "key": "Pennsylvania",
+          "n": 2
         },
         {
           "key": "Washington",
@@ -635,26 +658,34 @@
         {
           "key": "Texas",
           "n": 1
+        },
+        {
+          "key": "District of Columbia",
+          "n": 1
+        },
+        {
+          "key": "Florida",
+          "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 24
+          "n": 21
         },
         {
           "key": "mobile",
-          "n": 13
+          "n": 16
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 24
+          "n": 21
         },
         {
           "key": "Safari",
-          "n": 12
+          "n": 15
         },
         {
           "key": "Edge",
@@ -664,40 +695,29 @@
       "systems": [
         {
           "key": "iOS",
-          "n": 13
-        },
-        {
-          "key": "macOS",
-          "n": 12
+          "n": 16
         },
         {
           "key": "Windows",
           "n": 10
         },
         {
+          "key": "macOS",
+          "n": 9
+        },
+        {
           "key": "Linux",
           "n": 2
         }
       ],
-      "contactsBySource": [
-        {
-          "key": "search",
-          "n": 1
-        }
-      ],
-      "contactsByPage": [
-        {
-          "key": "/",
-          "n": 1
-        }
-      ],
-      "contactsByEntry": [
-        {
-          "key": "/",
-          "n": 1
-        }
-      ],
+      "contactsBySource": [],
+      "contactsByPage": [],
+      "contactsByEntry": [],
       "links": [
+        {
+          "key": "https://schooledthemusical.com/",
+          "n": 3
+        },
         {
           "key": "https://www.amazon.com/Irreplaceable-Everything-Teaching-Learning-technologists/dp/B0FT3PFX1K/",
           "n": 2
@@ -705,16 +725,12 @@
         {
           "key": "https://exercisesfortherecoveryofchildhood.com/",
           "n": 1
-        },
-        {
-          "key": "https://schooledthemusical.com/",
-          "n": 1
         }
       ],
       "internalLinks": [
         {
           "key": "https://peternilsson.us/consulting/",
-          "n": 8
+          "n": 6
         },
         {
           "key": "https://peternilsson.us/consulting/writing/",
@@ -735,18 +751,18 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-11-25T23:55:19.601Z",
-      "to": "2026-12-25T23:55:19.601Z",
+      "from": "2026-11-26T14:51:22.725Z",
+      "to": "2026-12-26T14:51:22.725Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 231,
-        "clicks": 116,
-        "links": 40,
-        "visitors": 165,
+        "views": 232,
+        "clicks": 118,
+        "links": 42,
+        "visitors": 166,
         "contacts": 15,
         "contactVisitors": 10,
-        "days": 30,
+        "days": 31,
         "medianPagesPerVisit": 1,
         "medianDepth": 47,
         "medianSecs": 10
@@ -754,8 +770,8 @@
       "series": [
         {
           "d": "2026-11-26",
-          "views": 4,
-          "visitors": 4
+          "views": 2,
+          "visitors": 2
         },
         {
           "d": "2026-11-27",
@@ -901,21 +917,26 @@
           "d": "2026-12-25",
           "views": 1,
           "visitors": 1
+        },
+        {
+          "d": "2026-12-26",
+          "views": 3,
+          "visitors": 3
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 137,
-          "visitors": 129,
+          "n": 140,
+          "visitors": 132,
           "depth": 40,
           "secs": 9,
-          "measured": 107
+          "measured": 110
         },
         {
           "key": "/consulting/",
-          "n": 38,
-          "visitors": 35,
+          "n": 37,
+          "visitors": 34,
           "depth": 69,
           "secs": 12,
           "measured": 34
@@ -946,8 +967,8 @@
         },
         {
           "key": "/consulting/speaking/",
-          "n": 6,
-          "visitors": 6,
+          "n": 5,
+          "visitors": 5,
           "depth": 43,
           "secs": 1,
           "measured": 5
@@ -1018,7 +1039,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 129
+          "n": 132
         },
         {
           "key": "/consulting/about/",
@@ -1026,7 +1047,7 @@
         },
         {
           "key": "/consulting/",
-          "n": 11
+          "n": 10
         },
         {
           "key": "/consulting/writing/",
@@ -1038,17 +1059,17 @@
         },
         {
           "key": "/consulting/speaking/",
-          "n": 3
+          "n": 2
         }
       ],
       "exits": [
         {
           "key": "/",
-          "n": 101
+          "n": 104
         },
         {
           "key": "/consulting/",
-          "n": 20
+          "n": 19
         },
         {
           "key": "/consulting/writing/",
@@ -1064,17 +1085,17 @@
         },
         {
           "key": "/consulting/speaking/",
-          "n": 5
+          "n": 4
         }
       ],
       "sources": [
         {
           "key": "direct",
-          "n": 94
+          "n": 93
         },
         {
           "key": "search",
-          "n": 73
+          "n": 75
         },
         {
           "key": "internal",
@@ -1088,7 +1109,7 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 65
+          "n": 67
         },
         {
           "key": "peternilsson.us",
@@ -1115,7 +1136,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 189
+          "n": 190
         },
         {
           "key": "PL",
@@ -1217,7 +1238,7 @@
         },
         {
           "key": "Ashburn, Virginia",
-          "n": 7
+          "n": 8
         },
         {
           "key": "Somerville, Massachusetts",
@@ -1248,6 +1269,10 @@
           "n": 4
         },
         {
+          "key": "Washington, District of Columbia",
+          "n": 4
+        },
+        {
           "key": "Portland, Maine",
           "n": 3
         },
@@ -1266,16 +1291,12 @@
         {
           "key": "Maple Glen, Pennsylvania",
           "n": 3
-        },
-        {
-          "key": "Washington, District of Columbia",
-          "n": 3
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 189
+          "n": 190
         },
         {
           "key": "PL",
@@ -1353,7 +1374,7 @@
       "states": [
         {
           "key": "Massachusetts",
-          "n": 49
+          "n": 48
         },
         {
           "key": "New York",
@@ -1365,7 +1386,7 @@
         },
         {
           "key": "California",
-          "n": 10
+          "n": 9
         },
         {
           "key": "Missouri",
@@ -1381,7 +1402,7 @@
         },
         {
           "key": "Virginia",
-          "n": 7
+          "n": 8
         },
         {
           "key": "Colorado",
@@ -1394,6 +1415,10 @@
         {
           "key": "Rhode Island",
           "n": 5
+        },
+        {
+          "key": "District of Columbia",
+          "n": 4
         },
         {
           "key": "Maine",
@@ -1416,10 +1441,6 @@
           "n": 3
         },
         {
-          "key": "District of Columbia",
-          "n": 3
-        },
-        {
           "key": "Utah",
           "n": 2
         },
@@ -1438,16 +1459,20 @@
         {
           "key": "Georgia",
           "n": 1
+        },
+        {
+          "key": "Florida",
+          "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 167
+          "n": 166
         },
         {
           "key": "mobile",
-          "n": 57
+          "n": 59
         },
         {
           "key": "tablet",
@@ -1457,11 +1482,11 @@
       "browsers": [
         {
           "key": "Chrome",
-          "n": 153
+          "n": 152
         },
         {
           "key": "Safari",
-          "n": 67
+          "n": 69
         },
         {
           "key": "Edge",
@@ -1483,7 +1508,7 @@
         },
         {
           "key": "iOS",
-          "n": 59
+          "n": 61
         },
         {
           "key": "Windows",
@@ -1491,7 +1516,7 @@
         },
         {
           "key": "Linux",
-          "n": 11
+          "n": 10
         },
         {
           "key": "Other",
@@ -1547,7 +1572,7 @@
         },
         {
           "key": "https://schooledthemusical.com/",
-          "n": 7
+          "n": 9
         },
         {
           "key": "https://educatorsnotebook.com/subscribe/",
@@ -1634,18 +1659,18 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-25T23:55:19.601Z",
-      "to": "2026-12-25T23:55:19.601Z",
+      "from": "2025-12-26T14:51:22.725Z",
+      "to": "2026-12-26T14:51:22.725Z",
       "available": false,
       "granularity": "day",
       "totals": {
-        "views": 872,
-        "clicks": 446,
-        "links": 153,
-        "visitors": 578,
+        "views": 875,
+        "clicks": 448,
+        "links": 155,
+        "visitors": 581,
         "contacts": 38,
         "contactVisitors": 28,
-        "days": 83,
+        "days": 84,
         "medianPagesPerVisit": 1,
         "medianDepth": 58,
         "medianSecs": 11
@@ -2065,16 +2090,21 @@
           "d": "2026-12-25",
           "views": 1,
           "visitors": 1
+        },
+        {
+          "d": "2026-12-26",
+          "views": 3,
+          "visitors": 3
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 513,
-          "visitors": 469,
+          "n": 516,
+          "visitors": 472,
           "depth": 47,
           "secs": 10,
-          "measured": 426
+          "measured": 429
         },
         {
           "key": "/consulting/",
@@ -2182,7 +2212,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 465
+          "n": 468
         },
         {
           "key": "/consulting/about/",
@@ -2208,7 +2238,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 379
+          "n": 382
         },
         {
           "key": "/consulting/about/",
@@ -2234,7 +2264,7 @@
       "sources": [
         {
           "key": "search",
-          "n": 312
+          "n": 315
         },
         {
           "key": "direct",
@@ -2256,7 +2286,7 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 286
+          "n": 289
         },
         {
           "key": "peternilsson.us",
@@ -2295,7 +2325,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 777
+          "n": 780
         },
         {
           "key": "PL",
@@ -2393,7 +2423,7 @@
         },
         {
           "key": "Ashburn, Virginia",
-          "n": 33
+          "n": 34
         },
         {
           "key": "Pittsburgh, Pennsylvania",
@@ -2416,11 +2446,11 @@
           "n": 17
         },
         {
-          "key": "Waimanalo, Hawaii",
-          "n": 14
+          "key": "Washington, District of Columbia",
+          "n": 15
         },
         {
-          "key": "Washington, District of Columbia",
+          "key": "Waimanalo, Hawaii",
           "n": 14
         },
         {
@@ -2459,7 +2489,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 777
+          "n": 780
         },
         {
           "key": "PL",
@@ -2601,7 +2631,7 @@
         },
         {
           "key": "Virginia",
-          "n": 36
+          "n": 37
         },
         {
           "key": "Indiana",
@@ -2641,7 +2671,7 @@
         },
         {
           "key": "District of Columbia",
-          "n": 14
+          "n": 15
         },
         {
           "key": "Rhode Island",
@@ -2665,7 +2695,7 @@
         },
         {
           "key": "Florida",
-          "n": 7
+          "n": 8
         },
         {
           "key": "Tennessee",
@@ -2743,7 +2773,7 @@
         },
         {
           "key": "mobile",
-          "n": 251
+          "n": 254
         },
         {
           "key": "tablet",
@@ -2757,7 +2787,7 @@
         },
         {
           "key": "Safari",
-          "n": 275
+          "n": 278
         },
         {
           "key": "Firefox",
@@ -2783,7 +2813,7 @@
         },
         {
           "key": "iOS",
-          "n": 236
+          "n": 239
         },
         {
           "key": "Windows",
@@ -2867,7 +2897,7 @@
       "links": [
         {
           "key": "https://schooledthemusical.com/",
-          "n": 42
+          "n": 44
         },
         {
           "key": "https://educatorsnotebook.com/subscribe/",
@@ -2959,17 +2989,17 @@
       "label": "All time",
       "short": "All",
       "from": "2026-10-04T07:39:33.300Z",
-      "to": "2026-12-25T23:55:19.601Z",
+      "to": "2026-12-26T14:51:22.725Z",
       "available": true,
       "granularity": "day",
       "totals": {
-        "views": 872,
-        "clicks": 446,
-        "links": 153,
-        "visitors": 578,
+        "views": 875,
+        "clicks": 448,
+        "links": 155,
+        "visitors": 581,
         "contacts": 38,
         "contactVisitors": 28,
-        "days": 83,
+        "days": 84,
         "medianPagesPerVisit": 1,
         "medianDepth": 58,
         "medianSecs": 11
@@ -3389,16 +3419,21 @@
           "d": "2026-12-25",
           "views": 1,
           "visitors": 1
+        },
+        {
+          "d": "2026-12-26",
+          "views": 3,
+          "visitors": 3
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 513,
-          "visitors": 469,
+          "n": 516,
+          "visitors": 472,
           "depth": 47,
           "secs": 10,
-          "measured": 426
+          "measured": 429
         },
         {
           "key": "/consulting/",
@@ -3506,7 +3541,7 @@
       "entries": [
         {
           "key": "/",
-          "n": 465
+          "n": 468
         },
         {
           "key": "/consulting/about/",
@@ -3532,7 +3567,7 @@
       "exits": [
         {
           "key": "/",
-          "n": 379
+          "n": 382
         },
         {
           "key": "/consulting/about/",
@@ -3558,7 +3593,7 @@
       "sources": [
         {
           "key": "search",
-          "n": 312
+          "n": 315
         },
         {
           "key": "direct",
@@ -3580,7 +3615,7 @@
       "referrers": [
         {
           "key": "google.com",
-          "n": 286
+          "n": 289
         },
         {
           "key": "peternilsson.us",
@@ -3619,7 +3654,7 @@
       "countries": [
         {
           "key": "US",
-          "n": 777
+          "n": 780
         },
         {
           "key": "PL",
@@ -3717,7 +3752,7 @@
         },
         {
           "key": "Ashburn, Virginia",
-          "n": 33
+          "n": 34
         },
         {
           "key": "Pittsburgh, Pennsylvania",
@@ -3740,11 +3775,11 @@
           "n": 17
         },
         {
-          "key": "Waimanalo, Hawaii",
-          "n": 14
+          "key": "Washington, District of Columbia",
+          "n": 15
         },
         {
-          "key": "Washington, District of Columbia",
+          "key": "Waimanalo, Hawaii",
           "n": 14
         },
         {
@@ -3783,7 +3818,7 @@
       "mapCountries": [
         {
           "key": "US",
-          "n": 777
+          "n": 780
         },
         {
           "key": "PL",
@@ -3925,7 +3960,7 @@
         },
         {
           "key": "Virginia",
-          "n": 36
+          "n": 37
         },
         {
           "key": "Indiana",
@@ -3965,7 +4000,7 @@
         },
         {
           "key": "District of Columbia",
-          "n": 14
+          "n": 15
         },
         {
           "key": "Rhode Island",
@@ -3989,7 +4024,7 @@
         },
         {
           "key": "Florida",
-          "n": 7
+          "n": 8
         },
         {
           "key": "Tennessee",
@@ -4067,7 +4102,7 @@
         },
         {
           "key": "mobile",
-          "n": 251
+          "n": 254
         },
         {
           "key": "tablet",
@@ -4081,7 +4116,7 @@
         },
         {
           "key": "Safari",
-          "n": 275
+          "n": 278
         },
         {
           "key": "Firefox",
@@ -4107,7 +4142,7 @@
         },
         {
           "key": "iOS",
-          "n": 236
+          "n": 239
         },
         {
           "key": "Windows",
@@ -4191,7 +4226,7 @@
       "links": [
         {
           "key": "https://schooledthemusical.com/",
-          "n": 42
+          "n": 44
         },
         {
           "key": "https://educatorsnotebook.com/subscribe/",
