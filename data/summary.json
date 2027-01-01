@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T16:19:10.143Z",
+  "generated": "2027-01-01T01:21:31.060Z",
   "defaultRange": "all",
   "order": [
     "24h",
@@ -17,68 +17,23 @@
       "key": "24h",
       "label": "Last 24 hours",
       "short": "24h",
-      "from": "2026-12-30T16:19:10.143Z",
-      "to": "2026-12-31T16:19:10.143Z",
+      "from": "2026-12-31T01:21:31.060Z",
+      "to": "2027-01-01T01:21:31.060Z",
       "available": true,
       "granularity": "hour",
       "totals": {
-        "views": 4,
+        "views": 2,
         "clicks": 2,
         "links": 1,
-        "visitors": 3,
+        "visitors": 1,
         "contacts": 0,
         "contactVisitors": 0,
-        "days": 2,
-        "medianPagesPerVisit": 1,
-        "medianDepth": 65,
-        "medianSecs": 19
+        "days": 1,
+        "medianPagesPerVisit": 2,
+        "medianDepth": 83,
+        "medianSecs": 22
       },
       "series": [
-        {
-          "t": "2026-12-30T17:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "t": "2026-12-30T18:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-30T19:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-30T20:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-30T21:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-30T22:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-30T23:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
-        {
-          "t": "2026-12-31T00:00:00.000Z",
-          "views": 1,
-          "visitors": 1
-        },
-        {
-          "t": "2026-12-31T01:00:00.000Z",
-          "views": 0,
-          "visitors": 0
-        },
         {
           "t": "2026-12-31T02:00:00.000Z",
           "views": 0,
@@ -153,16 +108,61 @@
           "t": "2026-12-31T16:00:00.000Z",
           "views": 0,
           "visitors": 0
+        },
+        {
+          "t": "2026-12-31T17:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-31T18:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-31T19:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-31T20:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-31T21:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-31T22:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2026-12-31T23:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2027-01-01T00:00:00.000Z",
+          "views": 0,
+          "visitors": 0
+        },
+        {
+          "t": "2027-01-01T01:00:00.000Z",
+          "views": 0,
+          "visitors": 0
         }
       ],
       "pages": [
         {
           "key": "/",
-          "n": 3,
-          "visitors": 3,
-          "depth": 59,
-          "secs": 13,
-          "measured": 2
+          "n": 1,
+          "visitors": 1,
+          "depth": 65,
+          "secs": 19,
+          "measured": 1
         },
         {
           "key": "/consulting/",
@@ -182,24 +182,16 @@
       "entries": [
         {
           "key": "/",
-          "n": 3
+          "n": 1
         }
       ],
       "exits": [
-        {
-          "key": "/",
-          "n": 2
-        },
         {
           "key": "/consulting/",
           "n": 1
         }
       ],
       "sources": [
-        {
-          "key": "direct",
-          "n": 2
-        },
         {
           "key": "search",
           "n": 1
@@ -223,71 +215,43 @@
       "countries": [
         {
           "key": "US",
-          "n": 3
-        },
-        {
-          "key": "CA",
-          "n": 1
+          "n": 2
         }
       ],
       "cities": [
         {
           "key": "Fairfax, Virginia",
           "n": 2
-        },
-        {
-          "key": "Burnaby, British Columbia",
-          "n": 1
-        },
-        {
-          "key": "Oak Ridge, Florida",
-          "n": 1
         }
       ],
       "mapCountries": [
         {
           "key": "US",
-          "n": 3
-        },
-        {
-          "key": "CA",
-          "n": 1
+          "n": 2
         }
       ],
       "states": [
         {
           "key": "Virginia",
           "n": 2
-        },
-        {
-          "key": "Florida",
-          "n": 1
         }
       ],
       "devices": [
         {
           "key": "desktop",
-          "n": 4
+          "n": 2
         }
       ],
       "browsers": [
         {
           "key": "Chrome",
-          "n": 4
+          "n": 2
         }
       ],
       "systems": [
         {
           "key": "macOS",
           "n": 2
-        },
-        {
-          "key": "Linux",
-          "n": 1
-        },
-        {
-          "key": "Windows",
-          "n": 1
         }
       ],
       "contactsBySource": [],
@@ -315,8 +279,8 @@
       "key": "week",
       "label": "Last week",
       "short": "Week",
-      "from": "2026-12-24T16:19:10.143Z",
-      "to": "2026-12-31T16:19:10.143Z",
+      "from": "2026-12-25T01:21:31.060Z",
+      "to": "2027-01-01T01:21:31.060Z",
       "available": true,
       "granularity": "day",
       "totals": {
@@ -764,8 +728,8 @@
       "key": "month",
       "label": "Last month",
       "short": "Month",
-      "from": "2026-12-01T16:19:10.143Z",
-      "to": "2026-12-31T16:19:10.143Z",
+      "from": "2026-12-02T01:21:31.060Z",
+      "to": "2027-01-01T01:21:31.060Z",
       "available": true,
       "granularity": "day",
       "totals": {
@@ -1663,8 +1627,8 @@
       "key": "year",
       "label": "Last year",
       "short": "Year",
-      "from": "2025-12-31T16:19:10.143Z",
-      "to": "2026-12-31T16:19:10.143Z",
+      "from": "2026-01-01T01:21:31.060Z",
+      "to": "2027-01-01T01:21:31.060Z",
       "available": false,
       "granularity": "day",
       "totals": {
@@ -3026,7 +2990,7 @@
       "label": "All time",
       "short": "All",
       "from": "2026-10-04T07:39:33.300Z",
-      "to": "2026-12-31T16:19:10.143Z",
+      "to": "2027-01-01T01:21:31.060Z",
       "available": true,
       "granularity": "day",
       "totals": {
